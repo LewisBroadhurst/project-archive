@@ -6,7 +6,7 @@ import CalculationOverview from './components/CalculationComponent/CalculationOv
 
 function App() {
 
-  return <main className='bg-orange-900 p-20'>
+  return <main className='bg-orange-600 p-20'>
     <section className='w-3/4 flex flex-col gap-32'>
       <HeaderIntroduction />
       

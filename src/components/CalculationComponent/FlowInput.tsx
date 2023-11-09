@@ -5,10 +5,11 @@ import React from 'react';
 export default function FlowInput () {
   
     return <section className='flex flex-col gap-2'>
-        <label>Enter your $/Million flow</label>
+        <label className='text-lg text-white'>Enter your $/Million flow</label>
         <input
-            placeholder='35$/M'
-            className='border-2 rounded-md p-2'
+            type='number'
+            placeholder='e.g. 35 $/M'
+            className='border-4 rounded-md p-6 text-4xl'
         />
     </section>
 };
