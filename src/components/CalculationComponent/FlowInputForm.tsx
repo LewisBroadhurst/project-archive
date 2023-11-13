@@ -1,12 +1,16 @@
 
-import React, { useState } from 'react';
+import React, { useState } from 'react'
+
+type FlowInputProps = {
+    setShowCalculationResults: React.Dispatch<React.SetStateAction<boolean>>
+}
 
 type FlowInputObject = {
     flowValueInput: number
     flowValueInputInMillions: number
 }
 
-export default function FlowInputForm() {
+export default function FlowInputForm({ setShowCalculationResults }: FlowInputProps) {
 
     const [flowValue, setFlowValue] = useState<FlowInputObject>({
         flowValueInput: 0,
@@ -25,6 +29,8 @@ export default function FlowInputForm() {
         setFlowValue({...flowValue, flowValueInputInMillions: flowValueInMillions})
 
         console.log(flowValue)
+
+        setShowCalculationResults(true)
     }
 
   
@@ -36,7 +42,7 @@ export default function FlowInputForm() {
                 type='number'
                 className='p-6 text-2xl max-w-[200px] focus:outline-none'
                 value={flowValueInput > 0 ? flowValueInput : ''}
-                placeholder='e.g. 10000'
+                placeholder='e.g. 100'
                 onChange={(event) => setFlowValue({...flowValue, flowValueInput: Number(event.target.value)})}
             />
             <span className='text-2xl font-bold p-6 hover:cursor-default'>Billion USD / Month</span>
