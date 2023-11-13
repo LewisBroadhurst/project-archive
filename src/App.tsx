@@ -6,15 +6,12 @@ import CTAOverview from './components/CallToAction/CTAOverview';
 
 function App() {
 
-  return <main className='bg-orange-600 p-32'>
-    <section className='max-w-[1000px] mx-auto flex flex-col gap-96'>
-      <section className='flex flex-col gap-32'>
-        <HeaderIntroduction />
+  return <main className='bg-orange-600'>
+    <section className='max-w-[1000px] mx-auto flex flex-col'>
+      <HeaderIntroduction />
       
-        <CalculationOverview />
-      </section>
+      <CalculationOverview />
       
-
       <CTAOverview />
     </section>
   </main>

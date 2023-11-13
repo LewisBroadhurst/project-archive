@@ -2,8 +2,8 @@ import React from 'react'
 
 export default function CTAOverview () {
 
-    return <section className='text-white flex flex-col gap-16'>
-        <h1 className='text-5xl'>Fancy getting kitted out with industry leading risk management technologies?</h1>
+    return <section className='flex flex-col justify-center gap-10 snap-center h-screen text-white'>
+        <h1 className='text-5xl text-center'>Fancy getting kitted out with industry leading risk management technologies?</h1>
 
         <section className='flex flex-col gap-4 self-center'>
             <form 

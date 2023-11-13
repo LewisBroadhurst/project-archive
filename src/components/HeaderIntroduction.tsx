@@ -18,7 +18,7 @@ export default function HeaderIntroduction() {
     }, []);
 
 
-    return <header className='flex flex-col gap-20 text-white'>
+    return <header className='flex flex-col justify-center snap-center h-screen gap-20 text-white'>
         <section className="">
             <h1 className="text-3xl">We are Mahi.</h1>
             <h1 className="text-6xl flex flex-row flex-wrap items-baseline gap-4">Introducing <span ref={siStrings} /></h1>
@@ -31,12 +31,6 @@ export default function HeaderIntroduction() {
             </section>
 
             <div className="h-[2px] rounded-sm bg-white"></div>
-
-            {/* <ol className="text-xl text-slate-100 list-inside pl-4">
-                <li className="list-decimal">Our proprietary risk reducing strategy, shown to increase typical $/M by 55%.</li>
-                <li className="list-decimal">Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-                <li className="list-decimal">Nostrum ipsa pariatur assumenda totam odit, enim itaque? Ut, accusamus?</li>
-            </ol> */}
 
             <section className="text-xl flex flex-col gap-4 text-slate-100">
                 <p className="text-2xl">
