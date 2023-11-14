@@ -1,18 +1,13 @@
 import React from 'react'
 
-type CalculationContainerProps = {
-    showCalculationResults: boolean
-    setShowCalculationResults: React.Dispatch<React.SetStateAction<boolean>>
-}
+export default function CalculationContainer({ className, toggleShowCalculationSummary }: { className: string, toggleShowCalculationSummary: any }) {
 
-export default function CalculationContainer({ showCalculationResults, setShowCalculationResults}: CalculationContainerProps) {
-
-    return <section className={`flex flex-col justify-center snap-center ${showCalculationResults ? '' : 'hidden'}`}>
+    return <section className={`flex flex-col justify-center ${className}`}>
         <span>Hello World</span>
 
         <button
             type='button'
-            onClick={() => setShowCalculationResults(false)}
+            onClick={toggleShowCalculationSummary}
         >
             Reset Calculation
         </button>

@@ -6,38 +6,34 @@ html {
   scroll-snap-type: y mandatory;
 }
 
-@keyframes flyIn {
+@keyframes containerIn {
   0% {
-    translate: -100% 0;
+    translate: 500% 0;
   }
   100% {
     translate: 0 0;
   }
 }
 
-@keyframes flyOut {
+@keyframes containerOut {
   0% {
     translate: 0 0;
   }
   100% {
-    translate: -100% 0;
+    translate: -200% 0;
   }
 }
 
-.calculation-entrance {
-  animation: forwards 1s ease-in flyIn;
+.container-entrance {
+  animation: containerIn 0.5s ease-in forwards;
 }
 
-.calculation-exit {
-  animation: forwards 1s ease-in flyOut;
+.container-exit {
+  animation: containerOut 1s ease-in forwards;
 }
 
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
-}
-
-input[type=number] {
-  -moz-appearance: textfield;
 }
