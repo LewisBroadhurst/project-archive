@@ -6,6 +6,32 @@ html {
   scroll-snap-type: y mandatory;
 }
 
+@keyframes flyIn {
+  0% {
+    translate: -100% 0;
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+
+@keyframes flyOut {
+  0% {
+    translate: 0 0;
+  }
+  100% {
+    translate: -100% 0;
+  }
+}
+
+.calculation-entrance {
+  animation: forwards 1s ease-in flyIn;
+}
+
+.calculation-exit {
+  animation: forwards 1s ease-in flyOut;
+}
+
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;

@@ -12,6 +12,8 @@ type FlowInputObject = {
 
 export default function FlowInputForm({ setShowCalculationResults }: FlowInputProps) {
 
+    const [isEntrance, setIsEntrance] = useState<boolean>(true)
+
     const [flowValue, setFlowValue] = useState<FlowInputObject>({
         flowValueInput: 0,
         flowValueInputInMillions: 0
@@ -29,12 +31,13 @@ export default function FlowInputForm({ setShowCalculationResults }: FlowInputPr
         setFlowValue({...flowValue, flowValueInputInMillions: flowValueInMillions})
 
         console.log(flowValue)
-
-        setShowCalculationResults(true)
+        
+        setIsEntrance(false)
+        // setShowCalculationResults(true)
     }
 
   
-    return <form className='flex flex-col items-start text-white' onSubmit={handleFormSubmit}>
+    return <form className={`flex flex-col items-start text-white ${isEntrance ? '' : 'calculation-exit'}`} onSubmit={handleFormSubmit}>
         <label>Average monthly USD flow in billions</label>
 
         <div className='flex flex-row items-center border-4 rounded-md text-slate-500 bg-white'>
