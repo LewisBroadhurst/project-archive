@@ -8,12 +8,12 @@ export default function CalculationOverview () {
     const [showCalculationSummary, setShowCalculationSummary] = useState<boolean>(false)
     const toggleShowCalculationSummary = () => setShowCalculationSummary(!showCalculationSummary)
 
-    const { flowValueInputInMillions } = useCalculationFromInput(toggleShowCalculationSummary)
+    const { flowPnlGain } = useCalculationFromInput(toggleShowCalculationSummary)
     // const { showCalculationSummary, toggleShowCalculationSummary } = useShowCalculationSummary()
 
-    console.log('rendering CalculationOverview')
+    console.log(flowPnlGain)
 
-    return <section className='flex flex-row items-center snap-center h-screen text-white'>
+    return <section className='flex flex-col justify-center snap-center h-screen text-white'>
 
         <section className={`flex flex-col gap-16 ${showCalculationSummary ? 'container-exit' : ''}`}>
             <section className="flex flex-col gap-4">

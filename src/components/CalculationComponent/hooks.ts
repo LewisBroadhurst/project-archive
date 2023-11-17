@@ -2,7 +2,7 @@ import React, { useState } from "react"
 
 type FlowInputObject = {
     flowValueInput: number
-    flowValueInputInMillions: number
+    flowPnlGain: number
 }
 
 export function useShowCalculationSummary() {
@@ -23,12 +23,12 @@ export function useCalculationFromInput(toggleShowCalculationSummary: any) {
 
     const [flowValue, setFlowValue] = useState<FlowInputObject>({
         flowValueInput: 0,
-        flowValueInputInMillions: 0
+        flowPnlGain: 0
     })
 
     const {
         flowValueInput,
-        flowValueInputInMillions
+        flowPnlGain
     } = flowValue
 
     const handleFlowValueInputChange = (event: any) => {
@@ -41,13 +41,22 @@ export function useCalculationFromInput(toggleShowCalculationSummary: any) {
         
         toggleShowCalculationSummary()
 
-        const flowValueInMillions = (Math.ceil(flowValueInput)) * 1_000_000_000_000
-        setFlowValue({...flowValue, flowValueInputInMillions: flowValueInMillions})
+        const flowValueInMillions = (Math.ceil(flowValueInput)) * 1_000
+        const flowPnlGain = flowValueInMillions * 20
+        setFlowValue({...flowValue, flowPnlGain: flowPnlGain})
+
+        // from 1-5 input, 1-5 Lamborgini Urus
+
+        // from 5-20 input, might be time to check out some exotic private islands
+
+        // from 20-50 input, might be time to buy a jet to fly to your private island
     }
+
+    console.log(flowValue)
 
     return {
         flowValueInput,
-        flowValueInputInMillions,
+        flowPnlGain,
         handleFlowValueInputChange,
         handleCalculateFlowClick
     }
