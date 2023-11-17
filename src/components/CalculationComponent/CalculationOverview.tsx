@@ -10,34 +10,44 @@ export default function CalculationOverview () {
     const toggleShowCalculationSummary = () => setShowCalculationSummary(!showCalculationSummary)
 
     const { flowPnlGain } = useCalculationFromInput(toggleShowCalculationSummary)
-    // const { showCalculationSummary, toggleShowCalculationSummary } = useShowCalculationSummary()
 
     console.log(flowPnlGain)
+
+    const helloRef = React.useRef(null);
+    const goodbyeRef = React.useRef(null);
+    const nodeRef = showCalculationSummary ? helloRef : goodbyeRef;
 
     return <section className='flex flex-col justify-center snap-center h-screen text-white'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
-                in={!showCalculationSummary}
-                timeout={1000}
+                key={showCalculationSummary.toString()}
+                nodeRef={nodeRef}
+                addEndListener={(done: any): any => {
+                    // @ts-ignore
+                    nodeRef.current?.addEventListener("transitionend", done, false);
+                }}
+                classNames="fade"
             >
-                {!showCalculationSummary ? 
-                    (<section className={`flex flex-col gap-16 ${showCalculationSummary ? 'container-exit' : ''}`}>
-                        <section className="flex flex-col gap-4">
-                            <h2 className="text-5xl">Let's work out what can SI do for your $/M flow.</h2>
+                <div ref={nodeRef} className="button-container">
+                    {
+                        !showCalculationSummary ? 
+                        (<section className={`flex flex-col gap-16`}>
+                            <section className="flex flex-col gap-4">
+                                <h2 className="text-5xl">Let's work out what can SI do for your $/M flow.</h2>
 
-                            <p className="text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
-                        </section>
+                                <p className="text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                            </section>
 
-                        <FlowInput
-                            toggleShowCalculationSummary={toggleShowCalculationSummary}
-                        />
-                    </section>) : 
-                    (<CalculationContainer 
-                        className={`${showCalculationSummary ? 'container-entrance' : 'hidden'}`} 
-                        toggleShowCalculationSummary={toggleShowCalculationSummary}
-                    />)
-                }
+                            <FlowInput
+                                toggleShowCalculationSummary={toggleShowCalculationSummary}
+                            />
+                        </section> 
+                        ) 
+                        : <CalculationContainer toggleShowCalculationSummary={toggleShowCalculationSummary}/>
+                    }
+
+                </div>
             </CSSTransition>
         </SwitchTransition>
 
