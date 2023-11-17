@@ -60,6 +60,6 @@ export default function CTAOverview () {
             </form>
         </section>
 
-        <p>Made with  by MahiMarkets</p>
+        <p className="self-center justify-self-end">Made with 🧡 by <a>MahiMarkets</a></p>
     </section>
 }
