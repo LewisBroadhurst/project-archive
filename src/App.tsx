@@ -1,7 +1,7 @@
 import React from 'react';
 import './App.css';
 import HeaderIntroduction from './components/Introduction/HeaderIntroduction';
-import CalculationOverview from './components/CalculationComponent/CalculationOverview';
+import CalculationOverview from './components/Calculation/CalculationOverview';
 import CTAOverview from './components/CallToAction/CTAOverview';
 
 function App() {
