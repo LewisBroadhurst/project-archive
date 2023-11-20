@@ -18,10 +18,10 @@ export default function HeaderIntroduction() {
     }, []);
 
 
-    return <header className='flex flex-col justify-center snap-center h-screen gap-20 text-white'>
+    return <header className='flex flex-col justify-center snap-center h-screen gap-20 text-white p-6 xl:p-0'>
         <section className="">
-            <h1 className="text-3xl">We are Mahi.</h1>
-            <h1 className="text-6xl flex flex-row flex-wrap items-baseline gap-4">Introducing <span ref={siStrings} /></h1>
+            <h1 className="xl:text-3xl">We are Mahi.</h1>
+            <h1 className="text-3xl flex flex-row flex-wrap items-baseline gap-2 xl:gap-4 xl:text-6xl">Introducing <span ref={siStrings} /></h1>
         </section>
 
         <section className="flex flex-col gap-6">
@@ -32,8 +32,8 @@ export default function HeaderIntroduction() {
 
             <div className="h-[2px] rounded-sm bg-white"></div>
 
-            <section className="text-xl flex flex-col gap-4 text-slate-100">
-                <p className="text-2xl">
+            <section className="text-lg flex flex-col gap-4 text-slate-100 xl:text-xl">
+                <p>
                     Our new B-Book risk management strategy, <span className="text-white font-bold">increasing typical $/M P&L by 10-20 $/M.</span>
                 </p>
 

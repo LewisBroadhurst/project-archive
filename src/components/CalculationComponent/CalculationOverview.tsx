@@ -17,7 +17,7 @@ export default function CalculationOverview () {
     const goodbyeRef = React.useRef(null);
     const nodeRef = showCalculationSummary ? helloRef : goodbyeRef;
 
-    return <section className='flex flex-col justify-center snap-center h-screen text-white'>
+    return <section className='flex flex-col justify-center snap-center p-5 h-screen text-white'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
@@ -34,9 +34,9 @@ export default function CalculationOverview () {
                         !showCalculationSummary ? 
                         (<section className={`flex flex-col gap-16`}>
                             <section className="flex flex-col gap-4">
-                                <h2 className="text-5xl">Let's work out what can SI do for your $/M flow.</h2>
+                                <h2 className="xl:text-5xl">Let's work out what can SI do for your $/M flow.</h2>
 
-                                <p className="text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                                <p className="xl:text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
                             </section>
 
                             <FlowInput

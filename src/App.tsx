@@ -7,7 +7,7 @@ import CTAOverview from './components/CallToAction/CTAOverview';
 function App() {
 
   return <main className='bg-orange-600'>
-    <section className='max-w-[1000px] mx-auto flex flex-col'>
+    <section className='mx-auto flex flex-col xl:max-w-[1000px]'>
       <HeaderIntroduction />
       
       <CalculationOverview />

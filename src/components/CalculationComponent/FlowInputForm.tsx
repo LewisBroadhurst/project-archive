@@ -14,16 +14,16 @@ export default function FlowInputForm({ toggleShowCalculationSummary }: any) {
             <input
                 type='number'
                 min={0}
-                className='p-6 text-2xl max-w-[200px] focus:outline-none'
+                className='xl:p-6 xl:text-2xl xl:max-w-[200px] focus:outline-none'
                 value={flowValueInput ? flowValueInput : ''}
                 placeholder='e.g. 100'
                 onChange={handleFlowValueInputChange}
             />
-            <span className='text-2xl font-bold p-6 hover:cursor-default'>Billion USD / Month</span>
+            <span className=' font-bold xl:p-6 xl:text-2xl hover:cursor-default'>Billion USD / Month</span>
 
             <button
                 type='submit'
-                className='p-6 text-2xl font-bold transition-all duration-300 border-l-4 hover:bg-orange-200 hover:border-orange-200'
+                className=' font-bold transition-all duration-300 border-l-4 xl:p-6 xl:text-2xl hover:bg-orange-200 hover:border-orange-200'
             >
                 Calculate 💸
             </button>
