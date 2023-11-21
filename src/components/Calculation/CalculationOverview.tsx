@@ -1,27 +1,64 @@
 import React, { useState } from "react";
 import FlowInput from "./FlowInputForm";
-import CalculationContainer from "./CalculationResults/CalculationContainer";
-import { useCalculationFromInput, useShowCalculationSummary } from "./hooks";
+import CalculationContainer from "./CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
+
+export type FlowInputObject = {
+    flowValueInput: number
+    flowPnlGain: number
+    dailyFlowPnlGain: number
+}
 
 export default function CalculationOverview () {
 
-    const [showCalculationSummary, setShowCalculationSummary] = useState<boolean>(false)
-    const toggleShowCalculationSummary = () => setShowCalculationSummary(!showCalculationSummary)
+    const [showCalculation, setShowCalculation] = useState<boolean>(false)
 
-    const { flowPnlGain } = useCalculationFromInput(toggleShowCalculationSummary)
+    const [flowValue, setFlowValue] = useState<FlowInputObject>({
+        flowValueInput: 0,
+        flowPnlGain: 0,
+        dailyFlowPnlGain: 0
+    })
 
-    console.log(flowPnlGain)
+    const handleSetShowCalculation = (event?: any) => {
+        event.preventDefault()
+        setShowCalculation(!showCalculation)
+        console.log(showCalculation, flowValue)
+    }
 
+    const handleFlowValueInputChange = (event: any) => {
+        const flowValueInput = event.target.value
+
+        const flowValueInMillions = (Math.ceil(flowValueInput)) * 1_000
+
+        // x Mil * 20$/Mil = $PnL
+        const flowPnlGain = flowValueInMillions * 20
+        const dailyFlowPnlGain = flowPnlGain / 30
+
+        setFlowValue({
+            flowValueInput: flowValueInput, 
+            flowPnlGain: flowPnlGain, 
+            dailyFlowPnlGain: dailyFlowPnlGain
+        })
+
+        console.log(showCalculation, flowValue)
+
+        // from 1-5 input, 1-5 Lamborgini Urus
+        // from 5-20 input, might be time to check out some exotic private islands
+        // from 20-50 input, might be time to buy a jet to fly to your private island
+    }
+
+    
+
+    // Animation Related
     const helloRef = React.useRef(null);
     const goodbyeRef = React.useRef(null);
-    const nodeRef = showCalculationSummary ? helloRef : goodbyeRef;
+    const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
     return <section className='flex flex-col justify-center snap-center p-5 h-screen text-white'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
-                key={showCalculationSummary.toString()}
+                key={showCalculation.toString()}
                 nodeRef={nodeRef}
                 addEndListener={(done: any): any => {
                     // @ts-ignore
@@ -31,7 +68,7 @@ export default function CalculationOverview () {
             >
                 <div ref={nodeRef} className="button-container">
                     {
-                        !showCalculationSummary ? 
+                        !showCalculation ? 
                         (<section className={`flex flex-col gap-16`}>
                             <section className="flex flex-col gap-4">
                                 <h2 className="xl:text-5xl">Let's work out what can SI do for your $/M flow.</h2>
@@ -40,11 +77,16 @@ export default function CalculationOverview () {
                             </section>
 
                             <FlowInput
-                                toggleShowCalculationSummary={toggleShowCalculationSummary}
+                                flowValue={flowValue}
+                                handleFlowValueInputChange={handleFlowValueInputChange}
+                                handleSetShowCalculation={handleSetShowCalculation}
                             />
                         </section> 
                         ) 
-                        : <CalculationContainer toggleShowCalculationSummary={toggleShowCalculationSummary}/>
+                        : <CalculationContainer 
+                            flowValue={flowValue}
+                            handleSetShowCalculation={handleSetShowCalculation} 
+                        />
                     }
 
                 </div>

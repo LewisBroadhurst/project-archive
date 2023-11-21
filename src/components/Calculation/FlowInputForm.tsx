@@ -1,14 +1,11 @@
 
-import React, { useState } from 'react'
-import { useCalculationFromInput, useShowCalculationSummary } from './hooks'
+import { FlowInputObject } from './CalculationOverview'
 
-export default function FlowInputForm({ toggleShowCalculationSummary }: any) {
+export default function FlowInputForm({ flowValue, handleSetShowCalculation, handleFlowValueInputChange }: { flowValue: FlowInputObject, handleSetShowCalculation: () => void, handleFlowValueInputChange: (event: any) => void }) {
 
-    const { flowValueInput, handleFlowValueInputChange, handleCalculateFlowClick } = useCalculationFromInput(toggleShowCalculationSummary)
+    const { dailyFlowPnlGain, flowPnlGain, flowValueInput } = flowValue
 
-    console.log(flowValueInput)
-
-    return <form className={`flex flex-col items-start text-white`} onSubmit={handleCalculateFlowClick}>
+    return <form className={`flex flex-col items-start text-white`} onSubmit={handleSetShowCalculation}>
         <label>Average monthly USD flow in billions</label>
 
         <div className='flex flex-row items-center border-4 rounded-md text-slate-500 bg-white'>
