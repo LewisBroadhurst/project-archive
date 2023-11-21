@@ -17,7 +17,7 @@ export default function CalculationOverview () {
     const goodbyeRef = React.useRef(null);
     const nodeRef = showCalculationSummary ? helloRef : goodbyeRef;
 
-    return <section className='flex flex-col justify-center snap-center p-5 h-screen text-white'>
+    return <section className='flex flex-col justify-center snap-center p-5 h-screen'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
