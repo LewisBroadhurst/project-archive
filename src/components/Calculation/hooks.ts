@@ -3,6 +3,7 @@ import React, { useState } from "react"
 type FlowInputObject = {
     flowValueInput: number
     flowPnlGain: number
+    dailyFlowPnlGain: number
 }
 
 export function useShowCalculationSummary() {
@@ -19,16 +20,16 @@ export function useShowCalculationSummary() {
 
 export function useCalculationFromInput(toggleShowCalculationSummary: any) {
 
-    // const { toggleShowCalculationSummary } = useShowCalculationSummary()
-
     const [flowValue, setFlowValue] = useState<FlowInputObject>({
         flowValueInput: 0,
-        flowPnlGain: 0
+        flowPnlGain: 0,
+        dailyFlowPnlGain: 0
     })
 
     const {
         flowValueInput,
-        flowPnlGain
+        flowPnlGain,
+        dailyFlowPnlGain
     } = flowValue
 
     const handleFlowValueInputChange = (event: any) => {
@@ -43,20 +44,19 @@ export function useCalculationFromInput(toggleShowCalculationSummary: any) {
 
         const flowValueInMillions = (Math.ceil(flowValueInput)) * 1_000
         const flowPnlGain = flowValueInMillions * 20
-        setFlowValue({...flowValue, flowPnlGain: flowPnlGain})
+        const dailyFlowPnlGain = flowPnlGain / 30
+
+        setFlowValue({...flowValue, flowPnlGain, dailyFlowPnlGain})
 
         // from 1-5 input, 1-5 Lamborgini Urus
-
         // from 5-20 input, might be time to check out some exotic private islands
-
         // from 20-50 input, might be time to buy a jet to fly to your private island
     }
-
-    console.log(flowValue)
 
     return {
         flowValueInput,
         flowPnlGain,
+        dailyFlowPnlGain,
         handleFlowValueInputChange,
         handleCalculateFlowClick
     }
