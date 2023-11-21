@@ -71,9 +71,9 @@ export default function CalculationOverview () {
                         !showCalculation ? 
                         (<section className={`flex flex-col gap-16`}>
                             <section className="flex flex-col gap-4">
-                                <h2 className="xl:text-5xl">Let's work out what can SI do for your $/M flow.</h2>
+                                <h2 className="text-3xl md:text-5xl">Let's work out what can SI do for your $/M flow.</h2>
 
-                                <p className="xl:text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                                <p className="text-xl md:text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
                             </section>
 
                             <FlowInput

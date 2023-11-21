@@ -1,14 +1,14 @@
 export default function CTAOverview () {
 
     return <section className='flex flex-col justify-center gap-10 snap-center h-screen text-white p-5'>
-        <h1 className='text-2xl xl:text-5xl text-center'>Fancy getting kitted out with industry leading risk management technologies?</h1>
+        <h1 className='text-2xl md:text-4xl lg:text-5xl text-center'>Fancy getting kitted out with industry leading risk management technologies?</h1>
 
         <section className='flex flex-col gap-4 self-center'>
             <form 
                 method='POST'
                 action="mailto:lewis.broadhurst@mahimarkets.com"
                 encType="text/plain"
-                className='flex flex-col gap-2 w-[300px] xl:w-[700px]'
+                className='flex flex-col gap-2 w-[300px] md:w-[700px]'
                 onSubmit={() => {}}
             >
                 <div className='flex flex-col gap-1'>
@@ -60,6 +60,7 @@ export default function CTAOverview () {
             </form>
         </section>
 
-        <p className="self-center justify-self-end">Made with 🧡 by <a>MahiMarkets</a></p>
+        <p className="self-center justify-self-end">Made with 🧡</p>
+        {/* Add in Mahi Logo here */}
     </section>
 }
