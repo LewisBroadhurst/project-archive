@@ -2,40 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'SohneMager';
+  src: url('../public/SohneMager.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 html {
   scroll-snap-type: y mandatory;
-}
-
-@keyframes containerIn {
-  0% {
-    translate: 0 100%;
-    opacity: 0;
-    display: hidden;
-  }
-  100% {
-    translate: 0 0;
-    opacity: 1;
-  }
-}
-
-@keyframes containerOut {
-  0% {
-    translate: 0 0;
-    opacity: 1;
-  }
-  100% {
-    translate: 0 -100%;
-    opacity: 0;
-    display: hidden;
-  }
-}
-
-.container-entrance {
-  animation: containerIn 0.5s ease-in forwards;
-}
-
-.container-exit {
-  animation: containerOut 1s ease-in forwards;
+  font-family: 'SohneMager', sans-serif;
 }
 
 .fade-enter {

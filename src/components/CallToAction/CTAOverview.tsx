@@ -1,3 +1,4 @@
+
 export default function CTAOverview () {
 
     return <section className='flex flex-col justify-center gap-10 snap-center h-screen text-white p-5'>
@@ -60,7 +61,9 @@ export default function CTAOverview () {
             </form>
         </section>
 
-        <p className="self-center justify-self-end">Made with 🧡</p>
-        {/* Add in Mahi Logo here */}
+        <section className="flex flex-col items-center">
+            <p className="self-center justify-self-end">Made with 🧡</p>
+            <img src='./MAHIHLOGO.png' alt="Mahi Logo" className='w-1/2 md:w-1/4' />
+        </section>
     </section>
 }

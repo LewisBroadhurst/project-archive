@@ -19,8 +19,8 @@ export default function HeaderIntroduction() {
 
 
     return <header className='flex flex-col justify-center snap-center h-screen gap-20 text-white p-6 xl:p-0'>
-        <section className="">
-            <h1 className="md:text-3xl">We are Mahi.</h1>
+        <section className="flex flex-col gap-2">
+            <img src='./MAHIHLOGO.png' alt="Mahi Logo" className='w-40 md:w-60' />
             <h1 className="text-3xl flex flex-row flex-wrap items-baseline gap-2 md:gap-4 md:text-6xl">Introducing <span ref={siStrings} /></h1>
         </section>
 
