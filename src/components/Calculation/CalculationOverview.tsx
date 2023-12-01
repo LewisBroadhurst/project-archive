@@ -71,10 +71,18 @@ export default function CalculationOverview () {
                         !showCalculation ? 
                         (<section className="flex flex-row items-center gap-32">
 
-                            <section className="flex flex-col gap-8 w-72 ">
-                                <img src="./compass.png" alt="Compass" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
-                                <img src="./echo.png" alt="Echo" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
-                                <img src="./pulse.png" alt="Pulse" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
+                            <section className="flex flex-col gap-8 w-80">
+                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
+                                    <img src="./compass.png" alt="Compass" />
+                                </div>
+
+                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
+                                    <img src="./echo.png" alt="Echo" className="w-20"/>
+                                </div>
+
+                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
+                                    <img src="./pulse.png" alt="Pulse" className="w-24" />
+                                </div>
                             </section>
 
                             <section className={`flex flex-col justify-center gap-16`}>
