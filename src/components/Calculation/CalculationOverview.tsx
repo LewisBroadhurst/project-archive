@@ -54,7 +54,7 @@ export default function CalculationOverview () {
     const goodbyeRef = React.useRef(null);
     const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
-    return <section className='flex flex-col justify-center snap-center p-5 h-screen text-white'>
+    return <section className='flex flex-col justify-center items-center snap-center p-5 h-screen text-white'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
@@ -66,22 +66,43 @@ export default function CalculationOverview () {
                 }}
                 classNames="fade"
             >
-                <div ref={nodeRef} className="button-container">
+                <div ref={nodeRef}>
                     {
                         !showCalculation ? 
-                        (<section className={`flex flex-col gap-16`}>
-                            <section className="flex flex-col gap-4">
-                                <h2 className="text-3xl md:text-5xl">Let's work out what can SI do for your $/M flow.</h2>
+                        (<section className="flex flex-row items-center gap-32">
 
-                                <p className="text-xl md:text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                            <section className="flex flex-col gap-10 w-96">
+                                <img src="./compass.png" alt="Compass" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
+                                <img src="./echo.png" alt="Echo" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
+                                <img src="./pulse.png" alt="Pulse" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
                             </section>
 
-                            <FlowInput
-                                flowValue={flowValue}
-                                handleFlowValueInputChange={handleFlowValueInputChange}
-                                handleSetShowCalculation={handleSetShowCalculation}
-                            />
-                        </section> 
+                            <section className={`flex flex-col justify-center gap-16`}>
+
+                                <section className="flex flex-col gap-2">
+                                        <h2 className="text-3xl">
+                                            We have a range of tools that allow us to implement our Risk Management Strategies, 
+                                            analyse incoming flow, query incoming and stored data, and much more.
+                                        </h2>
+                                        <p className="text-md opacity-60">Click a tool on the left to learn about our products.</p>
+                                </section>
+
+                                <section className="flex flex-col gap-4">
+                                    <section>
+                                        <h2 className="text-xl md:text-3xl">For now, let's work out what can SI do for your $/M flow.</h2>
+
+                                        <p className="text-md opacity-60">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                                    </section>
+
+                                    <FlowInput
+                                        flowValue={flowValue}
+                                        handleFlowValueInputChange={handleFlowValueInputChange}
+                                        handleSetShowCalculation={handleSetShowCalculation}
+                                    />
+                                </section>
+
+                            </section> 
+                        </section>
                         ) 
                         : <CalculationContainer 
                             flowValue={flowValue}

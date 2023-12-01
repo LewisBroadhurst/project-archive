@@ -6,7 +6,7 @@ export default function FlowInputForm({ flowValue, handleSetShowCalculation, han
     const { flowValueInput } = flowValue
 
     return <form className={`flex flex-col items-start text-white`} onSubmit={handleSetShowCalculation}>
-        <label className='text-sm'>Average monthly USD flow in billions</label>
+        <label className='text-sm opacity-60'>Average monthly USD flow in billions</label>
 
         <div className='flex flex-row items-center border-4 rounded-md text-slate-500 bg-white'>
             <input
