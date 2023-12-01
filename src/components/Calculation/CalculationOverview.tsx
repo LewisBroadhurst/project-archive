@@ -71,10 +71,10 @@ export default function CalculationOverview () {
                         !showCalculation ? 
                         (<section className="flex flex-row items-center gap-32">
 
-                            <section className="flex flex-col gap-10 w-96">
-                                <img src="./compass.png" alt="Compass" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
-                                <img src="./echo.png" alt="Echo" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
-                                <img src="./pulse.png" alt="Pulse" className="bg-white p-2 rounded-sm opacity-70 hover:opacity-100 hover:cursor-pointer" />
+                            <section className="flex flex-col gap-8 w-72 ">
+                                <img src="./compass.png" alt="Compass" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
+                                <img src="./echo.png" alt="Echo" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
+                                <img src="./pulse.png" alt="Pulse" className="bg-white p-2 rounded-md opacity-70 duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer" />
                             </section>
 
                             <section className={`flex flex-col justify-center gap-16`}>
