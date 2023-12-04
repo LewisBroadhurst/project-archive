@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import FlowInput from "./FlowInputForm";
-import CalculationContainer from "./CalculationResultsContainer";
+import CalculationContainer from "../CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
 import LogoContainer from "./LogoContainer";
 import MahiProductsContainer from "./MahiProductsContainer";
@@ -71,20 +71,21 @@ export default function CalculationOverview () {
                 <div ref={nodeRef}>
                     {
                         !showCalculation ? 
-                        (<section className="flex flex-col items-center gap-32">
+                        (<section className="flex flex-col justify-center items-center gap-16">
 
-                            <section className={`flex flex-col justify-center gap-16 bg-white p-10 rounded-md shadow text-slate-700 border-slate-200 border`}>
+                            {/* Input Tablet */}
+                            <section className={`flex flex-col justify-center items-center gap-8 p-10`}>
 
-                                <section className="flex flex-col gap-4">
-                                    <p className="text-2xl">Let's work out what can SI do for your $/M flow.</p>
-                                    <p className="text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
-
-                                    <FlowInput
-                                        flowValue={flowValue}
-                                        handleFlowValueInputChange={handleFlowValueInputChange}
-                                        handleSetShowCalculation={handleSetShowCalculation}
-                                    />
+                                <section className="flex flex-col justify-center items-center gap-2 text-center">
+                                    <p className="text-4xl">Now, let's work out what SI can do for you.</p>
+                                    <p className="text-2xl opacity-60">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
                                 </section>
+
+                                <FlowInput
+                                    flowValue={flowValue}
+                                    handleFlowValueInputChange={handleFlowValueInputChange}
+                                    handleSetShowCalculation={handleSetShowCalculation}
+                                />
 
                             </section> 
 

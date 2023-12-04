@@ -21,25 +21,17 @@ export default function CalculationChart({handleSetShowCalculation}: {handleSetS
             margin={{
                 top: 25,
                 right: 30,
-                left: 0,
+                left: -10,
                 bottom: 15,
             }}
         >
             <Line type="monotone" strokeDasharray='3 3' dataKey="typicalPnl" stroke="#8884d8" dot={{ r: 2 }} activeDot={{ r: 4 }}/>
             <Line type="monotone" dataKey="improvedMahiPnl" stroke="#EA580C" dot={{ r: 2 }} activeDot={{ r: 4 }}/>
-            <XAxis dataKey="name" />
-            <YAxis />
-            <Legend />
+            <XAxis dataKey="name" fontSize={10} />
+            <YAxis fontSize={10} />
+            <Legend iconSize={10} wrapperStyle={{fontSize: 14}}/>
             <Tooltip wrapperStyle={{fontSize: 10}} />
             <CartesianGrid strokeDasharray='3 3' stroke="#ccc" className='opacity-20' />
         </LineChart>
-
-        <button 
-            type='button'
-            className='text-white opacity-30'
-            onClick={handleSetShowCalculation}
-        >
-            Reset
-        </button>
     </section>
 }

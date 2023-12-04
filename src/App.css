@@ -42,8 +42,7 @@ input::-webkit-inner-spin-button {
 }
 
 .logoContainer {
-  animation-duration: 500;
-  transition: all;
+  transition: all ease-in-out 500ms;
 }
 
 .logoContainer:hover {

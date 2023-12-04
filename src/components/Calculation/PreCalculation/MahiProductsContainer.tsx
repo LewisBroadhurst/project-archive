@@ -2,7 +2,7 @@ import LogoContainer from "./LogoContainer";
 
 export default function MahiProductsContainer() {
 
-    return <section className="flex flex-col justify-center items-center text-center gap-4">
+    return <section className="flex flex-col justify-center items-center text-center gap-4 w-[800px]">
 
     {/* Mahi Products */}
 
@@ -12,10 +12,8 @@ export default function MahiProductsContainer() {
     </h2>
 
     <section className="flex flex-row gap-10">
-        <LogoContainer src="./compass.png" alt="Compass" className='w-24' imgClassName='w-24' />
-        
         <LogoContainer src="./echo.png" alt="Echo" className='w-24' imgClassName='w-14' />
-
+        <LogoContainer src="./compass.png" alt="Compass" className='w-24' imgClassName='w-24' />
         <LogoContainer src="./pulse.png" alt="Pulse" className='w-24' imgClassName='w-16' />
     </section>
 
