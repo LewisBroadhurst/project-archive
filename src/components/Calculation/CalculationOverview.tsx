@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import FlowInput from "./FlowInputForm";
 import CalculationContainer from "./CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
+import LogoContainer from "./LogoContainer";
+import MahiProductsContainer from "./MahiProductsContainer";
 
 export type FlowInputObject = {
     flowValueInput: number
@@ -35,9 +37,9 @@ export default function CalculationOverview () {
         const dailyFlowPnlGain = flowPnlGain / 30
 
         setFlowValue({
-            flowValueInput: flowValueInput, 
-            flowPnlGain: flowPnlGain, 
-            dailyFlowPnlGain: dailyFlowPnlGain
+            flowValueInput: Math.round(flowValueInput), 
+            flowPnlGain: Math.round(flowPnlGain), 
+            dailyFlowPnlGain: Math.round(dailyFlowPnlGain)
         })
 
         console.log(showCalculation, flowValue)
@@ -54,7 +56,7 @@ export default function CalculationOverview () {
     const goodbyeRef = React.useRef(null);
     const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
-    return <section className='flex flex-col justify-center items-center snap-center p-5 h-screen text-white'>
+    return <section className='flex flex-col justify-center items-center snap-center h-screen text-white'>
 
         <SwitchTransition mode="out-in">
             <CSSTransition
@@ -69,38 +71,13 @@ export default function CalculationOverview () {
                 <div ref={nodeRef}>
                     {
                         !showCalculation ? 
-                        (<section className="flex flex-row items-center gap-32">
+                        (<section className="flex flex-col items-center gap-32">
 
-                            <section className="flex flex-col gap-8 w-80">
-                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
-                                    <img src="./compass.png" alt="Compass" />
-                                </div>
-
-                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
-                                    <img src="./echo.png" alt="Echo" className="w-20"/>
-                                </div>
-
-                                <div className="p-2 py-4 h-24 bg-white rounded-md opacity-60 flex justify-center flex-col duration-500 transition-all hover:scale-105 hover:opacity-100 hover:cursor-pointer">
-                                    <img src="./pulse.png" alt="Pulse" className="w-24" />
-                                </div>
-                            </section>
-
-                            <section className={`flex flex-col justify-center gap-16`}>
-
-                                <section className="flex flex-col gap-2">
-                                        <h2 className="text-3xl">
-                                            We have a range of tools that allow us to implement our Risk Management Strategies, 
-                                            analyse incoming flow, query incoming and stored data, and much more.
-                                        </h2>
-                                        <p className="text-md opacity-60">Click a tool on the left to learn about our products.</p>
-                                </section>
+                            <section className={`flex flex-col justify-center gap-16 bg-white p-10 rounded-md shadow text-slate-700 border-slate-200 border`}>
 
                                 <section className="flex flex-col gap-4">
-                                    <section>
-                                        <h2 className="text-xl md:text-3xl">For now, let's work out what can SI do for your $/M flow.</h2>
-
-                                        <p className="text-md opacity-60">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
-                                    </section>
+                                    <p className="text-2xl">Let's work out what can SI do for your $/M flow.</p>
+                                    <p className="text-2xl">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
 
                                     <FlowInput
                                         flowValue={flowValue}
@@ -110,6 +87,8 @@ export default function CalculationOverview () {
                                 </section>
 
                             </section> 
+
+                            <MahiProductsContainer />
                         </section>
                         ) 
                         : <CalculationContainer 
