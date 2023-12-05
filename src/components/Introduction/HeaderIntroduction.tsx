@@ -32,9 +32,9 @@ export default function HeaderIntroduction() {
 
             <div className="h-[2px] rounded-sm bg-white"></div>
 
-            <section className="text-md flex flex-col gap-4 text-slate-100 md:text-xl">
-                <p>
-                    Our new B-Book risk management strategy, <span className="text-white font-bold">increasing typical $/M P&L by 10-20 $/M.</span>
+            <section className="text-md flex flex-col gap-4 md:text-xl">
+                <p className="font-bold">
+                    Our new B-Book risk management strategy, increasing typical $/M P&L by 10-20 $/M.
                 </p>
 
                 <p>
@@ -47,8 +47,6 @@ export default function HeaderIntroduction() {
                     opportunity for internalisation in the portfolio, whilst reducing the possibility of PnL variations and over-hedging.
                 </p>
             </section>
-
-            
         </section>
     </header>
 }

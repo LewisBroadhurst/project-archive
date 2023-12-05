@@ -1,5 +1,5 @@
 import CalculationChart from './CalculationChart'
-import { FlowInputObject } from '../PreCalculation/CalculationOverview'
+import { FlowInputObject } from '../CalculationOverview'
 
 export default function CalculationContainer({ flowValue, handleSetShowCalculation }: { flowValue: FlowInputObject, handleSetShowCalculation: () => void }) {
 
@@ -17,26 +17,28 @@ export default function CalculationContainer({ flowValue, handleSetShowCalculati
             <p className='text-2xl'>
                 <span className='opacity-60'>Our data shows we can get a </span>
                 <span className='text-opacity-100 font-bold'>20$/M uplift on typical flow. </span>
-                <span className='opacity-60'>With your monthly flow of ${flowValueInput} Billion we could bring in an </span>
-                <span className='text-white font-bold'>extra ${flowPnlGain} every month*.</span>
+                <span className='opacity-60'>With your monthly flow of ${flowValueInput.toLocaleString()} Billion we could bring in an </span>
+                <span className='text-white font-bold'>extra ${flowPnlGain.toLocaleString()} every month*.</span>
             </p>
 
             <section className='flex flex-col gap-1 text-2xl'>
                 <p>What impact would that have on your business?</p>
-                <p className='text-sm opacity-40'>Pssst. By the way, today you've potentially missed out on ${dailyFlowPnlGain}.</p>
+                <p className='text-sm opacity-40'>Pssst. By the way, today you've potentially missed out on ${dailyFlowPnlGain.toLocaleString()}.</p>
             </section>
 
-            <section className='flex flex-row gap-10'>
-                <button
+            <section className='flex flex-row gap-10 scroll-smooth'>
+                <a
+                    href='#contact-mahi'
                     type='button'
-                    className='bg-white text-orange-600 font-bold p-4 rounded-lg border-2 border-slate-300 hover:bg-orange-100'
+                    className='text-orange-600 font-bold border-2 rounded-md text-xl
+                        bg-slate-100 p-3 px-6 border-slate-300 hover:bg-orange-200 hover:border-orange-200'
                 >
-                    Contact Us
-                </button>
+                    Learn More
+                </a>
 
                 <button 
                     type='button'
-                    className='text-white opacity-30'
+                    className='text-white opacity-30 hover:opacity-60'
                     onClick={handleSetShowCalculation}
                 >
                     Reset

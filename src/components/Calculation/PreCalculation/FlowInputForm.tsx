@@ -1,5 +1,5 @@
 
-import { FlowInputObject } from './CalculationOverview'
+import { FlowInputObject } from '../CalculationOverview'
 
 export default function FlowInputForm({ flowValue, handleSetShowCalculation, handleFlowValueInputChange }: { flowValue: FlowInputObject, handleSetShowCalculation: () => void, handleFlowValueInputChange: (event: any) => void }) {
 

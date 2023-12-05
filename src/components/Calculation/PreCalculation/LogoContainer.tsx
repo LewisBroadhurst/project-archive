@@ -1,8 +1,14 @@
 
-export default function LogoContainer({src, alt, className, imgClassName}: {src: string, alt: string, className?: string, imgClassName?: string}) {
+export default function LogoContainer(
+    {src, alt, className, imgClassName, href}: 
+    {src: string, alt: string, href: string, className?: string, imgClassName?: string}
+) {
 
-    return <div 
-        className={`p-2 py-4 h-18 bg-white rounded-md opacity-60 flex flex-col justify-center items-center logoContainer ${className}`}>
+    return <a 
+        className={`p-2 py-4 h-18 bg-white rounded-md opacity-60 flex flex-col justify-center items-center logoContainer ${className}`}
+        href={href}
+        target="_blank"
+    >
         <img src={src} alt={alt} className={imgClassName} />
-    </div>
+    </a>
 }

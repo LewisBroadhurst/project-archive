@@ -12,9 +12,9 @@ export default function MahiProductsContainer() {
     </h2>
 
     <section className="flex flex-row gap-10">
-        <LogoContainer src="./echo.png" alt="Echo" className='w-24' imgClassName='w-14' />
-        <LogoContainer src="./compass.png" alt="Compass" className='w-24' imgClassName='w-24' />
-        <LogoContainer src="./pulse.png" alt="Pulse" className='w-24' imgClassName='w-16' />
+        <LogoContainer src="./echo.png" alt="Echo" className='w-24' imgClassName='w-14' href='https://mahimarkets.com/software/mfxecho/' />
+        <LogoContainer src="./compass.png" alt="Compass" className='w-24' imgClassName='w-24' href='https://mahimarkets.com/software/mfxcompass/' />
+        <LogoContainer src="./pulse.png" alt="Pulse" className='w-24' imgClassName='w-16' href='https://mahimarkets.com/software/mfxpulse/' />
     </section>
 
 </section>

@@ -1,9 +1,9 @@
 import React, { useState } from "react";
-import FlowInput from "./FlowInputForm";
-import CalculationContainer from "../CalculationContainer/CalculationResultsContainer";
+import FlowInput from "./PreCalculation/FlowInputForm";
+import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
-import LogoContainer from "./LogoContainer";
-import MahiProductsContainer from "./MahiProductsContainer";
+import LogoContainer from "./PreCalculation/LogoContainer";
+import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
 
 export type FlowInputObject = {
     flowValueInput: number
@@ -24,7 +24,12 @@ export default function CalculationOverview () {
     const handleSetShowCalculation = (event?: any) => {
         event.preventDefault()
         setShowCalculation(!showCalculation)
-        console.log(showCalculation, flowValue)
+
+        if (showCalculation) setFlowValue({
+            flowValueInput: 0,
+            flowPnlGain: 0,
+            dailyFlowPnlGain: 0
+        })
     }
 
     const handleFlowValueInputChange = (event: any) => {
@@ -41,8 +46,6 @@ export default function CalculationOverview () {
             flowPnlGain: Math.round(flowPnlGain), 
             dailyFlowPnlGain: Math.round(dailyFlowPnlGain)
         })
-
-        console.log(showCalculation, flowValue)
 
         // from 1-5 input, 1-5 Lamborgini Urus
         // from 5-20 input, might be time to check out some exotic private islands
