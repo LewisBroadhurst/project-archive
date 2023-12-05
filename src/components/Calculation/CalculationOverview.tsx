@@ -74,14 +74,14 @@ export default function CalculationOverview () {
                 <div ref={nodeRef}>
                     {
                         !showCalculation ? 
-                        (<section className="flex flex-col justify-center items-center gap-16">
+                        (<section className="flex flex-col justify-center items-center gap-6 sm:gap-16">
 
                             {/* Input Tablet */}
                             <section className={`flex flex-col justify-center items-center gap-8 p-10`}>
 
-                                <section className="flex flex-col justify-center items-center gap-2 text-center">
-                                    <p className="text-4xl">Now, let's work out what SI can do for you.</p>
-                                    <p className="text-2xl opacity-60">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
+                                <section className="flex flex-col justify-center items-center gap-2 sm:text-center">
+                                    <p className="text-2xl md:text-4xl">Now, let's work out what SI can do for you.</p>
+                                    <p className="text-lg md:text-2xl opacity-60">Enter your typical monthly flow volumes below to demonstrate the power of SI.</p>
                                 </section>
 
                                 <FlowInput

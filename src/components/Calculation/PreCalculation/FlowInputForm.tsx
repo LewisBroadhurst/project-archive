@@ -6,15 +6,15 @@ export default function FlowInputForm({ flowValue, handleSetShowCalculation, han
     const { flowValueInput } = flowValue
 
     return <form className={`flex flex-col items-start text-white`} onSubmit={handleSetShowCalculation}>
-        <label className='text-sm opacity-60'>Average monthly USD flow in billions</label>
+        <label className='text-xs sm:text-sm opacity-60'>Average monthly USD flow in billions</label>
 
-        <div className='flex flex-row items-center border-4 rounded-md text-slate-500 bg-slate-100 text-xl'>
+        <div className='flex flex-row items-center border-4 rounded-md text-slate-500 bg-slate-100 text-sm sm:text-xl'>
             <input
                 required
                 type='number'
                 min={1}
                 minLength={1}
-                className='w-24 p-2 bg-slate-100 md:p-4 md:max-w-[200px] focus:outline-none'
+                className='max-w-[50px] p-2 bg-slate-100 md:p-4 md:max-w-[200px] focus:outline-none'
                 value={flowValueInput ? flowValueInput : ''}
                 placeholder='100'
                 onChange={handleFlowValueInputChange}

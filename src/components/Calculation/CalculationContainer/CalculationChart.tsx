@@ -1,6 +1,6 @@
 import { CartesianGrid, Line, LineChart, XAxis, YAxis, Tooltip, Legend } from 'recharts'
 
-export default function CalculationChart({handleSetShowCalculation}: {handleSetShowCalculation: any}) {
+export default function CalculationChart() {
 
     const data = [
         // Current flow value + improved flow value
@@ -14,8 +14,8 @@ export default function CalculationChart({handleSetShowCalculation}: {handleSetS
 
     return <section className='flex flex-col gap-2 items-center'>
         <LineChart 
-            width={400} 
-            height={400} 
+            width={350}
+            height={350}
             data={data} 
             className='bg-white rounded-sm flex flex-row items-center justify-center p-2 text-slate-500'
             margin={{
