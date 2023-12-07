@@ -82,7 +82,7 @@ export default function FunFactContainer({flowValue}: {flowValue: FlowInputObjec
                 <span>Carribean Island</span>
             </FunFactValuesContainer>
 
-            <FunFactLabel>By the way we're free next week.</FunFactLabel>
+            <FunFactLabel>By the way, we're free next week...</FunFactLabel>
         </>
     }
 
