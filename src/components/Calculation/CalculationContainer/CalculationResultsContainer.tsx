@@ -11,7 +11,7 @@ export default function CalculationContainer({ flowValue, handleSetShowCalculati
         <FunFactContainer flowValue={flowValue} />
 
         {/* USD gains */}
-        <section className='flex flex-col justify-start items-start gap-4 w-[330px] sm:w-[500px] sm:gap-8'>
+        <section className='flex flex-col justify-start items-start gap-4 sm:w-[500px] sm:gap-8'>
 
             <h1 className='text-xl sm:text-3xl sm:text-center border-b-2 pb-1'>Breaking down the numbers...</h1>
 
