@@ -100,9 +100,9 @@ export default function FunFactContainer({
   }
 
   return (
-    <section className="border rounded-md flex flex-row w-full lg:w-[400px] lg:flex-col">
-      <section className="p-6 hidden md:flex flex-col gap-6 border-r flex-1 lg:border-b">
-        <section className="border-b pb-1 opacity-75 flex flex-row justify-between">
+    <section className="flex w-full flex-row rounded-md border lg:w-[400px] lg:flex-col">
+      <section className="hidden flex-1 flex-col gap-6 border-r p-6 md:flex lg:border-b">
+        <section className="flex flex-row justify-between border-b pb-1 opacity-75">
           <h2>Monthly Value Add</h2>
           <h2>${flowPnlGain.toLocaleString()}</h2>
         </section>
@@ -110,8 +110,8 @@ export default function FunFactContainer({
         {renderMonthlyValueAdd()}
       </section>
 
-      <section className="p-6 flex flex-col gap-6 flex-1">
-        <section className="border-b pb-1 opacity-75 flex flex-row justify-between">
+      <section className="flex flex-1 flex-col gap-6 p-6">
+        <section className="flex flex-row justify-between border-b pb-1 opacity-75">
           <h2>Yearly Value Add</h2>
           <h2>${(flowPnlGain * 12).toLocaleString()}</h2>
         </section>

@@ -4,10 +4,10 @@ export default function CTAOverview() {
   return (
     <section
       id="contact-mahi"
-      className="flex flex-col justify-center gap-6 mx-auto snap-center h-screen text-white p-6 sm:w-[350px] md:gap-20 lg:w-[800px]"
+      className="mx-auto flex h-screen snap-center flex-col justify-center gap-6 p-6 text-white sm:w-[350px] md:gap-20 lg:w-[800px]"
     >
       <section className="flex flex-col gap-6">
-        <h1 className="text-lg md:text-2xl text-center">
+        <h1 className="text-center text-lg md:text-2xl">
           Fancy getting kitted out with industry leading risk management
           technologies?
         </h1>

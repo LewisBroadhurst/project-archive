@@ -24,12 +24,12 @@ export default function CalculationChart() {
   ];
 
   return (
-    <section className="flex flex-col gap-2 items-center">
+    <section className="flex flex-col items-center gap-2">
       <ComposedChart
         width={350}
         height={350}
         data={data}
-        className="bg-white rounded-sm flex flex-row items-center justify-center p-2 text-slate-500"
+        className="flex flex-row items-center justify-center rounded-sm bg-white p-2 text-slate-500"
         margin={{
           top: 25,
           right: 30,

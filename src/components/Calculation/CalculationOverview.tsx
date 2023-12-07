@@ -58,7 +58,7 @@ export default function CalculationOverview() {
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
   return (
-    <section className="flex flex-col justify-center items-center snap-center h-screen text-white p-6">
+    <section className="flex h-screen snap-center flex-col items-center justify-center p-6 text-white">
       <SwitchTransition mode="out-in">
         <CSSTransition
           key={showCalculation.toString()}
@@ -71,16 +71,16 @@ export default function CalculationOverview() {
         >
           <div ref={nodeRef}>
             {!showCalculation ? (
-              <section className="flex flex-col justify-center items-center gap-6 sm:gap-16">
+              <section className="flex flex-col items-center justify-center gap-6 sm:gap-16">
                 {/* Input Tablet */}
                 <section
-                  className={`flex flex-col justify-center items-center gap-8 p-10`}
+                  className={`flex flex-col items-center justify-center gap-8 p-10`}
                 >
-                  <section className="flex flex-col justify-center items-center gap-2 sm:text-center">
+                  <section className="flex flex-col items-center justify-center gap-2 sm:text-center">
                     <p className="text-2xl md:text-4xl">
                       Now, let's work out what SI can do for you.
                     </p>
-                    <p className="text-lg md:text-2xl opacity-60">
+                    <p className="text-lg opacity-60 md:text-2xl">
                       Enter your typical monthly flow volumes below to
                       demonstrate the power of SI.
                     </p>

@@ -13,7 +13,7 @@ export default function LogoContainer({
 }) {
   return (
     <a
-      className={`p-2 py-4 h-18 bg-white rounded-md opacity-60 flex flex-col justify-center items-center logoContainer ${className}`}
+      className={`h-18 logoContainer flex flex-col items-center justify-center rounded-md bg-white p-2 py-4 opacity-60 ${className}`}
       href={href}
       target="_blank"
     >
