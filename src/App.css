@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: 'SohneMager';
-  src: url('../public/SohneMager.otf') format('opentype');
+  font-family: "SohneMager";
+  src: url("../public/SohneMager.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-snap-type: y mandatory;
-  font-family: 'SohneMager', sans-serif;
+  scroll-snap-type: y proximity;
+  font-family: "SohneMager", sans-serif;
 }
 
 .fade-enter {
@@ -33,7 +33,9 @@ html {
 }
 .fade-enter-active,
 .fade-exit-active {
-  transition: opacity 500ms, transform 500ms;
+  transition:
+    opacity 500ms,
+    transform 500ms;
 }
 
 input::-webkit-outer-spin-button,
