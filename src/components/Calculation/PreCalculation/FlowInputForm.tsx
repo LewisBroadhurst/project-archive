@@ -20,7 +20,7 @@ export default function FlowInputForm({
         Average monthly USD flow in billions
       </label>
 
-      <div className="flex flex-row items-center rounded-md border-4 bg-slate-100 text-sm text-slate-500 sm:text-xl">
+      <div className="flex flex-row items-baseline rounded-md border-4 bg-slate-100 text-sm text-slate-500 sm:text-xl">
         <input
           required
           type="number"
@@ -32,14 +32,14 @@ export default function FlowInputForm({
           onChange={handleFlowValueInputChange}
         />
 
-        <span className="whitespace-nowrap p-4 font-bold hover:cursor-default">
+        <span className="whitespace-nowrap p-4 font-bold text-xs sm:text-xl hover:cursor-default">
           Billion USD/Month
         </span>
 
         <button
           disabled={!flowValueInput}
           type="submit"
-          className={`hover:border-orange-200} whitespace-nowrap border-l-4 p-4 font-bold transition-all duration-300 hover:bg-orange-200 md:p-6`}
+          className={`hover:border-orange-200 whitespace-nowrap border-l-4 p-4 font-bold transition-all duration-300 text-xs sm:text-xl hover:bg-orange-200 md:p-6`}
         >
           Calculate 💸
         </button>

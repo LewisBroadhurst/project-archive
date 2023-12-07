@@ -71,12 +71,12 @@ export default function CalculationOverview() {
         >
           <div ref={nodeRef}>
             {!showCalculation ? (
-              <section className="flex flex-col items-center justify-center gap-6 sm:gap-16">
+              <section className="flex flex-col items-center justify-center gap-10 p-10 sm:gap-16">
                 {/* Input Tablet */}
                 <section
-                  className={`flex flex-col items-center justify-center gap-8 p-10`}
+                  className={`flex flex-col items-start justify-center gap-6 md:items-center`}
                 >
-                  <section className="flex flex-col items-center justify-center gap-2 sm:text-center">
+                  <section className="flex flex-col items-start justify-center gap-2 md:items-center md:text-center">
                     <p className="text-2xl md:text-4xl">
                       Now, let's work out what SI can do for you.
                     </p>

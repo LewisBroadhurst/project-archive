@@ -2,7 +2,7 @@ import LogoContainer from "./LogoContainer";
 
 export default function MahiProductsContainer() {
   return (
-    <section className="flex flex-col items-center justify-center gap-4 px-10 text-center sm:w-[500px] sm:p-0 lg:w-[800px]">
+    <section className="flex flex-col items-start justify-center gap-4 md:w-[550px] md:items-center md:text-center lg:w-[800px]">
       {/* Mahi Products */}
 
       <h2 className="text-xs opacity-60 sm:text-lg">
