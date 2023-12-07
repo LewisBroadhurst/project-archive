@@ -10,7 +10,7 @@ export default function CTAOverview () {
             <h1 className='text-lg md:text-2xl text-center'>Fancy getting kitted out with industry leading risk management technologies?</h1>
 
             <section className='flex flex-col gap-4 self-center'>
-                <Widget id="oVhu1D2V" className="sm:h-[400px] w-72 md:w-[450px] lg:w-[700px]" />
+                <Widget id="oVhu1D2V" className="min-h-[300px] sm:h-[400px] w-72 md:w-[450px] lg:w-[700px]" />
             </section>
         </section>
 
