@@ -4,7 +4,7 @@ export default function CTAOverview() {
   return (
     <section
       id="contact-mahi"
-      className="mx-auto flex h-screen snap-center flex-col justify-center gap-6 p-6 text-white sm:w-[350px] md:gap-20 lg:w-[800px]"
+      className="mx-auto flex h-screen flex-col justify-center gap-6 p-6 text-white sm:w-[350px] md:gap-20 lg:w-[800px]"
     >
       <section className="flex flex-col gap-6">
         <h1 className="text-center text-lg md:text-2xl">

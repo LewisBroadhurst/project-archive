@@ -24,7 +24,7 @@ export default function HeaderIntroduction() {
   }, []);
 
   return (
-    <header className="flex h-screen snap-center flex-col justify-center gap-6 p-6 text-white sm:gap-12 md:gap-20 xl:p-0">
+    <header className="flex h-screen flex-col justify-center gap-6 p-6 text-white sm:gap-12 md:gap-20 xl:p-0">
       <section className="flex flex-col gap-2">
         <img src="./MAHIHLOGO.png" alt="Mahi Logo" className="w-40 md:w-60" />
         <h1 className="flex flex-row flex-wrap items-baseline gap-2 text-3xl md:gap-4 md:text-6xl">
