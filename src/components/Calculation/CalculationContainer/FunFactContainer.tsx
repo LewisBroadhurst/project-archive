@@ -9,7 +9,7 @@ function FunFactValuesContainer({ children }: { children: React.ReactNode }) {
 }
 
 function FunFactLabel({ children }: { children: React.ReactNode }) {
-  return <span className="opacity-75">{children}</span>;
+  return <span className="text-sm opacity-75 sm:text-base">{children}</span>;
 }
 
 export default function FunFactContainer({
@@ -106,7 +106,7 @@ export default function FunFactContainer({
   return (
     <section className="flex w-full flex-row rounded-md border lg:w-[400px] lg:flex-col">
       <section className="hidden flex-1 flex-col gap-4 border-r p-4 sm:gap-6 sm:p-6 md:flex lg:border-b">
-        <section className="flex flex-row justify-between border-b pb-1 opacity-75">
+        <section className="flex flex-row justify-between border-b pb-1 text-sm opacity-75 sm:text-base">
           <h2>Monthly Value Add</h2>
           <h2>${flowPnlGain.toLocaleString()}</h2>
         </section>
@@ -115,7 +115,7 @@ export default function FunFactContainer({
       </section>
 
       <section className="flex flex-1 flex-col gap-4 p-4 sm:gap-6 sm:p-6">
-        <section className="flex flex-row justify-between border-b pb-1 opacity-75">
+        <section className="flex flex-row justify-between border-b pb-1 text-sm opacity-75 sm:text-base">
           <h2>Yearly Value Add</h2>
           <h2>${(flowPnlGain * 12).toLocaleString()}</h2>
         </section>
