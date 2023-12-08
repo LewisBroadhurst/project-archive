@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import FlowInput from "./PreCalculation/FlowInputForm";
 import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
-import LogoContainer from "./PreCalculation/LogoContainer";
 import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
 
 export type FlowInputObject = {
@@ -58,7 +57,7 @@ export default function CalculationOverview() {
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
   return (
-    <section className="flex h-screen snap-center flex-col items-center justify-center p-6 text-white">
+    <section className="flex h-100svh snap-center flex-col items-center justify-center p-6 text-white">
       <SwitchTransition mode="out-in">
         <CSSTransition
           key={showCalculation.toString()}

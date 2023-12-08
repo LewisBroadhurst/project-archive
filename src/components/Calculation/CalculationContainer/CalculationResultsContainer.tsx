@@ -1,4 +1,3 @@
-import CalculationChart from "./CalculationChart";
 import { FlowInputObject } from "../CalculationOverview";
 import FunFactContainer from "./FunFactContainer";
 

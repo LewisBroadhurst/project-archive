@@ -53,3 +53,7 @@ input::-webkit-inner-spin-button {
   cursor: pointer;
   opacity: 1;
 }
+
+.h-100svh {
+  height: 100svh;
+}
