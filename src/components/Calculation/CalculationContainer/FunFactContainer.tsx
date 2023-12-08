@@ -1,7 +1,7 @@
 import { FlowInputObject } from "../CalculationOverview";
 
 function FunFactValuesContainer({ children }: { children: React.ReactNode }) {
-  return <section className="flex flex-col gap-1 text-3xl">{children}</section>;
+  return <section className="flex flex-col gap-1 text-2xl sm:text-3xl">{children}</section>;
 }
 
 function FunFactLabel({ children }: { children: React.ReactNode }) {
@@ -101,7 +101,7 @@ export default function FunFactContainer({
 
   return (
     <section className="flex w-full flex-row rounded-md border lg:w-[400px] lg:flex-col">
-      <section className="hidden flex-1 flex-col gap-6 border-r p-6 md:flex lg:border-b">
+      <section className="hidden flex-1 flex-col gap-6 border-r p-4 sm:p-6 md:flex lg:border-b">
         <section className="flex flex-row justify-between border-b pb-1 opacity-75">
           <h2>Monthly Value Add</h2>
           <h2>${flowPnlGain.toLocaleString()}</h2>
