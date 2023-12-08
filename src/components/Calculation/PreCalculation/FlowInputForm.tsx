@@ -32,14 +32,14 @@ export default function FlowInputForm({
           onChange={handleFlowValueInputChange}
         />
 
-        <span className="whitespace-nowrap p-4 font-bold text-xs sm:text-xl hover:cursor-default">
+        <span className="whitespace-nowrap p-4 text-xs font-bold hover:cursor-default sm:text-xl">
           Billion USD/Month
         </span>
 
         <button
           disabled={!flowValueInput}
           type="submit"
-          className={`hover:border-orange-200 whitespace-nowrap border-l-4 p-4 font-bold transition-all duration-300 text-xs sm:text-xl hover:bg-orange-200 md:p-6`}
+          className={`whitespace-nowrap border-l-4 p-4 text-xs font-bold transition-all duration-300 hover:border-orange-200 hover:bg-orange-200 sm:text-xl md:p-6`}
         >
           Calculate 💸
         </button>
