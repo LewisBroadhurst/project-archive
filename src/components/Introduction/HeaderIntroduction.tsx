@@ -37,15 +37,17 @@ export default function HeaderIntroduction() {
           <h2 className="text-2xl text-white md:text-3xl">
             Systematic Internalistion
           </h2>
-          <span className="text-sm italic">Risk Management Strategy</span>
+          <span className="text-sm italic opacity-60">
+            Risk Management Strategy
+          </span>
         </section>
 
         <div className="h-[2px] rounded-sm bg-white"></div>
 
-        <section className="sm:text-md flex flex-col gap-4 text-sm md:text-xl">
+        <section className="sm:text-md flex flex-col gap-4 text-sm opacity-80 md:text-xl">
           <p className="font-bold">
             Our new B-Book risk management strategy, increasing typical $/M P&L
-            by 10-20 $/M.
+            yields by 20+ $/M.
           </p>
 
           <p>

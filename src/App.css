@@ -11,7 +11,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-snap-type: y proximity;
   font-family: "SohneMager", sans-serif;
 }
 
@@ -54,10 +53,6 @@ input::-webkit-inner-spin-button {
   opacity: 1;
 }
 
-.h-100svh {
-  height: 100svh;
-}
-
-input {
-  touch-action: manipulation;
+input:focus {
+  overflow: hidden;
 }

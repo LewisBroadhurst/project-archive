@@ -20,19 +20,21 @@ export default function CalculationContainer({
           Breaking down the numbers...
         </h1>
 
-        <p className="text-md sm:text-2xl">
-          <span className="opacity-60">Our data shows we can get a </span>
-          <span className="font-bold text-opacity-100">
-            20$/M uplift on typical flow.{" "}
+        <section>
+          <p className="text-md sm:text-2xl">
+            <span className="opacity-60">
+              Our simulations show we can generate a{" "}
+            </span>
+            <span>
+              20$/M+ uplift on typical flow, extracting an extra $
+              {flowPnlGain.toLocaleString()} profit every month*.{" "}
+            </span>
+          </p>
+          <span className="text-sm opacity-40">
+            Based on your current ${flowValueInput.toLocaleString()}{" "}
+            Billion/Month flow volume.
           </span>
-          <span className="opacity-60">
-            With your monthly flow of ${flowValueInput.toLocaleString()} Billion
-            we could bring in an{" "}
-          </span>
-          <span className="font-bold text-white">
-            extra ${flowPnlGain.toLocaleString()} every month*.
-          </span>
-        </p>
+        </section>
 
         <section className="text-md flex flex-col gap-1 sm:text-2xl">
           <p>What impact would that have on your business?</p>
