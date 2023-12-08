@@ -57,7 +57,7 @@ export default function CalculationOverview() {
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
   return (
-    <section className="flex h-100svh snap-center flex-col items-center justify-center p-6 text-white">
+    <section className="flex h-100svh snap-normal flex-col items-center justify-center p-6 text-white">
       <SwitchTransition mode="out-in">
         <CSSTransition
           key={showCalculation.toString()}
