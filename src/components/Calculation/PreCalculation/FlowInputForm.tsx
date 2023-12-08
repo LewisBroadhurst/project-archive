@@ -20,7 +20,7 @@ export default function FlowInputForm({
         Average monthly USD flow in billions
       </label>
 
-      <div className="flex flex-row items-baseline rounded-md border-4 bg-slate-100 text-sm text-slate-500 sm:text-xl">
+      <div className="flex flex-row items-baseline rounded-md border-4 bg-slate-100 text-[16px] text-slate-500 sm:text-xl">
         <input
           required
           type="number"
