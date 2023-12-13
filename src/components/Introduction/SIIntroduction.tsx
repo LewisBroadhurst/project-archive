@@ -8,12 +8,12 @@ export default function SIIntroduction() {
   React.useEffect(() => {
     const typed = new Typed(siStrings.current, {
       strings: [
-        "Introducing SI.",
-        "Increased $/M.",
-        "Lower hedging costs.",
-        "Higher spread retention.",
+        "Introducing SI",
+        "Increased $/M",
+        "Lower hedging costs",
+        "Higher spread retention",
         "A bonus from the boss?",
-        "Introducing SI.",
+        "Introducing SI",
       ],
       typeSpeed: 75,
     });
@@ -31,9 +31,7 @@ export default function SIIntroduction() {
     >
       <section className="flex flex-col gap-2">
         <img src="./MAHIHLOGO.png" alt="Mahi Logo" className="w-40" />
-        <h1 className="flex flex-row flex-wrap items-baseline gap-2 text-3xl md:gap-4 md:text-5xl">
-          <span ref={siStrings} />
-        </h1>
+        <h1 className="flex flex-row flex-wrap items-baseline gap-2 text-3xl md:gap-4 md:text-5xl"><span ref={siStrings} /></h1>
       </section>
 
       <section className="flex flex-col gap-6">
