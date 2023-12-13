@@ -3,6 +3,7 @@ import FlowInput from "./PreCalculation/FlowInputForm";
 import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
 import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
+import NavigationArrow from "../Navigation/NavigationArrow";
 
 export type FlowInputObject = {
   flowValueInput: number;
@@ -58,8 +59,8 @@ export default function CalculationOverview() {
 
   return (
     <section 
-      id="calculation"
-      className="flex flex-col items-center justify-center text-white lg:h-screen"
+      id="si-calculation"
+      className="flex flex-col items-center justify-center text-white lg:h-screen lg:snap-center"
     >
       <SwitchTransition mode="out-in">
         <CSSTransition
@@ -73,10 +74,10 @@ export default function CalculationOverview() {
         >
           <div ref={nodeRef}>
             {!showCalculation ? (
-              <section className="flex flex-col justify-center gap-8 lg:gap-16 lg:items-center">
+              <section className="flex flex-col justify-center gap-8 lg:gap-16">
                 {/* Input Tablet */}
                 
-                <section className="flex flex-col items-start justify-center gap-2 lg:items-center lg:text-center">
+                <section className="flex flex-col items-start justify-center gap-2">
                   <p className="text-2xl lg:text-4xl">
                     Now, let's work out what SI can do for you.
                   </p>
@@ -103,6 +104,8 @@ export default function CalculationOverview() {
           </div>
         </CSSTransition>
       </SwitchTransition>
+
+      <NavigationArrow href="#contact-mahi" />
     </section>
   );
 }

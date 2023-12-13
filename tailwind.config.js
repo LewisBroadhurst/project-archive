@@ -2,7 +2,11 @@
 module.exports = {
   content: ["./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        "mahi-orange": '#FF4514'
+      }
+    },
   },
   plugins: [],
 };
