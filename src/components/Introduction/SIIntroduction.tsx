@@ -50,8 +50,7 @@ export default function SIIntroduction() {
 
         <section className="sm:text-md flex flex-col gap-4 text-sm opacity-80 md:text-xl">
           <p className="font-bold">
-            Our new B-Book risk management strategy, increasing typical $/M P&L
-            yields by 20+ $/M.
+            Our new B-Book risk management strategy, increasing typical P&L yields by $20/M+.
           </p>
 
           <p>
