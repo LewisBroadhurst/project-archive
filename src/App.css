@@ -60,7 +60,6 @@ input::-webkit-inner-spin-button {
 }
 
 .navigationArrow {
-  display: hidden;
   opacity: 50%;
   align-self: center;
   position: relative;

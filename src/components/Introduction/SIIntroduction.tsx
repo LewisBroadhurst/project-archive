@@ -56,7 +56,7 @@ export default function SIIntroduction() {
 
           <p>
             Avoid the pitfalls associated with the accumulation of large risk
-            positions and resulting PnL swings by keeping risk bound to a time
+            positions and resulting P&L swings by keeping risk bound to a time
             limited window.
           </p>
 
@@ -64,7 +64,7 @@ export default function SIIntroduction() {
             Clear risk at discrete intervals using advanced hedging techniques
             and predictive signals to maximise the opportunity for
             internalisation in the portfolio, whilst reducing the possibility of
-            PnL variations and over-hedging.
+            P&L variations and over-hedging.
           </p>
         </section>
       </section>
