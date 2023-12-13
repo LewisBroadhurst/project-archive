@@ -26,7 +26,7 @@ export default function SIIntroduction() {
   return (
     <header 
       id="SI-introduction"
-      className="flex flex-col justify-center gap-6 px-6 pt-24 text-white sm:gap-12 md:gap-20 lg:h-screen xl:p-0"
+      className="flex flex-col justify-center gap-6 pt-24 text-white sm:gap-12 md:gap-20 lg:h-screen xl:p-0"
     >
       <section className="flex flex-col gap-2">
         <img src="./MAHIHLOGO.png" alt="Mahi Logo" className="w-40 md:w-60" />

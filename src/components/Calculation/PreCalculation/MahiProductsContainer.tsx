@@ -2,16 +2,16 @@ import LogoContainer from "./LogoContainer";
 
 export default function MahiProductsContainer() {
   return (
-    <section className="flex flex-col items-start justify-center gap-4 md:w-[550px] md:items-center md:text-center lg:w-[800px]">
+    <section className="flex flex-col items-start justify-center gap-4 lg:items-center lg:text-center lg:w-[800px]">
       {/* Mahi Products */}
 
-      <h2 className="text-xs opacity-60 sm:text-lg">
+      <h2 className="text-xs opacity-60 md:text-lg">
         We have a range of tools that allow us to implement our Risk Management
         Strategies, analyse incoming flow, query incoming and stored data, and
         much more.
       </h2>
 
-      <section className="flex flex-row gap-4 md:gap-10">
+      <section className="flex flex-row gap-4 lg:gap-10">
         <LogoContainer
           src="./echo.png"
           alt="Echo"
