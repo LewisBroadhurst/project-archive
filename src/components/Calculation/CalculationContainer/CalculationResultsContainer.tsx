@@ -26,7 +26,7 @@ export default function CalculationContainer({
               Our simulations show we can generate a{" "}
             </span>
             <span>
-              $20/M+ uplift on typical flow, extracting an extra $
+              $20+/M uplift on typical flow, extracting an extra $
               {flowPnlGain.toLocaleString()} profit every month*.{" "}
             </span>
           </p>
