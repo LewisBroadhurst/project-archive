@@ -57,7 +57,10 @@ export default function CalculationOverview() {
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
   return (
-    <section className="flex h-screen flex-col items-center justify-center p-6 text-white">
+    <section 
+      id="calculation"
+      className="flex flex-col items-center justify-center px-6 text-white lg:h-screen"
+    >
       <SwitchTransition mode="out-in">
         <CSSTransition
           key={showCalculation.toString()}
@@ -70,10 +73,10 @@ export default function CalculationOverview() {
         >
           <div ref={nodeRef}>
             {!showCalculation ? (
-              <section className="flex flex-col items-center justify-center gap-10 p-10 sm:gap-16">
+              <section className="flex flex-col justify-center gap-10 lg:p-10 sm:gap-16 lg:items-center">
                 {/* Input Tablet */}
                 <section
-                  className={`flex flex-col items-start justify-center gap-6 md:items-center`}
+                  className={`flex flex-col items-start justify-center gap-6 lg:items-center`}
                 >
                   <section className="flex flex-col items-start justify-center gap-2 md:items-center md:text-center">
                     <p className="text-2xl md:text-4xl">

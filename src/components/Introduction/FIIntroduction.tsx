@@ -1,18 +1,18 @@
 import React from "react";
 import Typed from "typed.js";
 
-export default function HeaderIntroduction() {
-  const siStrings = React.useRef(null);
+export default function FIIntroduction() {
+  const fiStrings = React.useRef(null);
 
   React.useEffect(() => {
-    const typed = new Typed(siStrings.current, {
+    const typed = new Typed(fiStrings.current, {
       strings: [
-        "SI.",
+        "FI.",
         "increased $/M.",
         "lower hedging costs.",
         "higher spread retention.",
         "a bonus from the boss?",
-        "SI.",
+        "FI.",
       ],
       typeSpeed: 80,
     });
@@ -24,11 +24,14 @@ export default function HeaderIntroduction() {
   }, []);
 
   return (
-    <header className="flex h-screen flex-col justify-center gap-6 p-6 text-white sm:gap-12 md:gap-20 xl:p-0">
+    <header 
+      id="SI-introduction"
+      className="flex flex-col justify-center gap-6 px-6 pt-24 text-white sm:gap-12 md:gap-20 lg:h-screen xl:p-0"
+    >
       <section className="flex flex-col gap-2">
         <img src="./MAHIHLOGO.png" alt="Mahi Logo" className="w-40 md:w-60" />
         <h1 className="flex flex-row flex-wrap items-baseline gap-2 text-3xl md:gap-4 md:text-6xl">
-          Introducing <span ref={siStrings} />
+          Introducing <span ref={fiStrings} />
         </h1>
       </section>
 

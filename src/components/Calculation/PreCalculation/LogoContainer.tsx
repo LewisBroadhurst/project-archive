@@ -13,9 +13,9 @@ export default function LogoContainer({
 }) {
   return (
     <a
-      className={`h-18 logoContainer flex flex-col items-center justify-center rounded-md bg-white p-2 py-4 opacity-60 ${className}`}
+      className={`logoContainer flex flex-col items-center justify-center rounded-md bg-white p-2 py-4 opacity-60 ${className}`}
       href={href}
-      rel="noopener"
+      rel="_blank"
     >
       <img src={src} alt={alt} className={imgClassName} />
     </a>
