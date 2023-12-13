@@ -15,7 +15,7 @@ export default function SIIntroduction() {
         "A bonus from the boss?",
         "Introducing SI.",
       ],
-      typeSpeed: 80,
+      typeSpeed: 75,
     });
 
     return () => {
