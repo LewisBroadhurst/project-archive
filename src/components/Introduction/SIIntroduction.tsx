@@ -47,7 +47,7 @@ export default function SIIntroduction() {
         <div className="h-[2px] rounded-sm bg-white"></div>
 
         <section className="sm:text-md flex flex-col gap-4 text-sm opacity-80 md:text-xl">
-          <p className="font-bold">
+          <p>
             Our new B-Book risk management strategy, increasing typical P&L yields by $20+/M.
           </p>
 
