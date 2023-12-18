@@ -1,6 +1,5 @@
 {
   "name": "si-website",
-  "homepage": "https://mahimarkets.com/systematic-internalisation/",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
