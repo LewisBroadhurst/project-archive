@@ -30,7 +30,7 @@ export default function FIIntroduction() {
       className="flex flex-col justify-center gap-6 pt-24 text-white sm:gap-12 lg:h-screen lg:snap-center xl:p-0"
     >
       <section className="flex flex-col gap-2">
-        <img src="./MAHIHLOGO.png" alt="Mahi Logo" className="w-40" />
+        <img src="./mahihlogo.png" alt="Mahi Logo" className="w-40" />
         <h1 className="flex flex-row flex-wrap items-baseline gap-2 text-3xl md:gap-4 md:text-5xl"><span ref={siStrings} /></h1>
       </section>
 

@@ -61,7 +61,9 @@ export default function CalculationContainer({
             Reset
           </button>
         </section>
+
       </section>
+      
     </section>
   );
 }
