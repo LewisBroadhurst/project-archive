@@ -79,10 +79,11 @@ export default function CalculationOverview() {
                 
                 <section className="flex flex-col items-start justify-center gap-2">
                   <p className="text-2xl lg:text-4xl">
-                    Now, let's work out what FI can do for you.
+                    Improving your pricing and execution techniques is great.
+                    Improving profits is better.
                   </p>
-                  <p className="text-lg opacity-60 lg:text-2xl">
-                    Enter your typical monthly flow volumes below to
+                  <p className="text-lg opacity-60 lg:text-xl">
+                    Enter your typical monthly flow volume below to
                     demonstrate the power of FI.
                   </p>
                 </section>

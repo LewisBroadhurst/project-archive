@@ -2,7 +2,7 @@ import React from "react";
 import Typed from "typed.js";
 import NavigationArrow from "../Navigation/NavigationArrow";
 
-export default function SIIntroduction() {
+export default function FIIntroduction() {
   const siStrings = React.useRef(null);
 
   React.useEffect(() => {
@@ -13,7 +13,7 @@ export default function SIIntroduction() {
         "Lower hedging costs",
         "Higher spread retention",
         "A bonus from the boss?",
-        "Introducing SI",
+        "Introducing FI",
       ],
       typeSpeed: 75,
     });
@@ -36,11 +36,11 @@ export default function SIIntroduction() {
 
       <section className="flex flex-col gap-6">
         <section className="flex flex-col gap-1">
-          <h2 className="text-2xl text-white md:text-3xl">
+          <h2 className="text-2xl md:text-3xl">
             Flow Imbalance
           </h2>
           <span className="text-sm italic opacity-60">
-            Risk Management Strategy
+            Pricing and Execution Techniques
           </span>
         </section>
 
@@ -58,8 +58,7 @@ export default function SIIntroduction() {
           </p>
 
           <p>
-            Enabling you to capture more spread relative to a clean mid, whilst also showing a very tight spread to customers with zero slippage.
-
+            This enables you to capture more spread relative to a clean mid, whilst also showing a very tight spread to customers with zero slippage.
           </p>
         </section>
       </section>
