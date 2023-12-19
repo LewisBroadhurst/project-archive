@@ -59,7 +59,7 @@ export default function CalculationOverview() {
 
   return (
     <section 
-      id="si-calculation"
+      id="fi-calculation"
       className="flex flex-col items-center justify-center text-white lg:h-screen lg:snap-center"
     >
       <SwitchTransition mode="out-in">
@@ -77,10 +77,10 @@ export default function CalculationOverview() {
               <section className="flex flex-col justify-center gap-8 lg:gap-16">
                 {/* Input Tablet */}
                 
-                <section className="flex flex-col items-start justify-center gap-2">
+                <section className="flex flex-col items-start justify-center gap-2 -mb-4 xl:-mb-10">
                   <p className="text-2xl lg:text-4xl">
                     Improving your pricing and execution techniques is great.
-                    Improving profits is better.
+                    Improving profit is better.
                   </p>
                   <p className="text-lg opacity-60 lg:text-xl">
                     Enter your typical monthly flow volume below to

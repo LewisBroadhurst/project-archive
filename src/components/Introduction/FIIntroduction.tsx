@@ -10,8 +10,7 @@ export default function FIIntroduction() {
       strings: [
         "Introducing FI",
         "Increased $/M",
-        "Lower hedging costs",
-        "Higher spread retention",
+        "Improved spread capture",
         "A bonus from the boss?",
         "Introducing FI",
       ],
@@ -53,7 +52,7 @@ export default function FIIntroduction() {
           </p>
 
           <p>
-            Pricing and execution techniques make for more PnL being generated regardless of the risk management technique used by making it more expensive 
+            Pricing and execution techniques lead to more P&L being generated regardless of the risk management technique used by making it more expensive 
             for the higher volume side and cheaper for the lower volume side. 
           </p>
 
