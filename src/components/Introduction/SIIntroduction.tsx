@@ -37,7 +37,7 @@ export default function SIIntroduction() {
       <section className="flex flex-col gap-6">
         <section className="flex flex-col gap-1">
           <h2 className="text-2xl text-white md:text-3xl">
-            Systematic Internalistion
+            Systematic Internalisation
           </h2>
           <span className="text-sm italic opacity-60">
             Risk Management Strategy
