@@ -79,11 +79,11 @@ export default function CalculationOverview() {
                 
                 <section className="flex flex-col items-start justify-center gap-2">
                   <p className="text-2xl lg:text-4xl">
-                    Now, let's work out what SI can do for you.
+                    Now, let's work out what FI can do for you.
                   </p>
                   <p className="text-lg opacity-60 lg:text-2xl">
                     Enter your typical monthly flow volumes below to
-                    demonstrate the power of SI.
+                    demonstrate the power of FI.
                   </p>
                 </section>
 

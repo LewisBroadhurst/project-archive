@@ -8,7 +8,7 @@ export default function SIIntroduction() {
   React.useEffect(() => {
     const typed = new Typed(siStrings.current, {
       strings: [
-        "Introducing SI",
+        "Introducing FI",
         "Increased $/M",
         "Lower hedging costs",
         "Higher spread retention",
@@ -26,7 +26,7 @@ export default function SIIntroduction() {
 
   return (
     <header 
-      id="SI-introduction"
+      id="fi-introduction"
       className="flex flex-col justify-center gap-6 pt-24 text-white sm:gap-12 lg:h-screen lg:snap-center xl:p-0"
     >
       <section className="flex flex-col gap-2">
@@ -37,7 +37,7 @@ export default function SIIntroduction() {
       <section className="flex flex-col gap-6">
         <section className="flex flex-col gap-1">
           <h2 className="text-2xl text-white md:text-3xl">
-            Systematic Internalistion
+            Flow Imbalance
           </h2>
           <span className="text-sm italic opacity-60">
             Risk Management Strategy
@@ -48,25 +48,23 @@ export default function SIIntroduction() {
 
         <section className="sm:text-md flex flex-col gap-4 text-sm opacity-80 md:text-xl">
           <p>
-            Our new B-Book risk management strategy, increasing typical P&L yields by $20+/M.
+            Flow Imbalance uses trade data to predict the future imbalance (i.e. will there be more buyers than sellers in 30, 60 or 180 seconds time) 
+            by exploiting the herding nature of retail flow.
           </p>
 
           <p>
-            Avoid the pitfalls associated with the accumulation of large risk
-            positions and resulting P&L swings by keeping risk bound to a time
-            limited window.
+            Pricing and execution techniques make for more PnL being generated regardless of the risk management technique used by making it more expensive 
+            for the higher volume side and cheaper for the lower volume side. 
           </p>
 
           <p>
-            Clear risk at discrete intervals using advanced hedging techniques
-            and predictive signals to maximise the opportunity for
-            internalisation in the portfolio, whilst reducing the possibility of
-            P&L variations and over-hedging.
+            Enabling you to capture more spread relative to a clean mid, whilst also showing a very tight spread to customers with zero slippage.
+
           </p>
         </section>
       </section>
 
-      <NavigationArrow href="#si-calculation" />
+      <NavigationArrow href="#fi-calculation" />
     </header>
   );
 }

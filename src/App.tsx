@@ -1,5 +1,5 @@
 import "./App.css";
-import SIIntroduction from "./components/Introduction/SIIntroduction";
+import SIIntroduction from "./components/Introduction/FIIntroduction";
 import CalculationOverview from "./components/Calculation/CalculationOverview";
 import CTAOverview from "./components/CallToAction/CTAOverview";
 
