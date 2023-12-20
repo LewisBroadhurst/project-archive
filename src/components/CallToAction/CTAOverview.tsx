@@ -20,7 +20,7 @@ export default function CTAOverview() {
     <section className="flex flex-col items-center gap-1 lg:relative lg:-bottom-20">
       <p className="self-center justify-self-end">Made with 🧡</p>
       <img
-        src="./MAHIHLOGO.png"
+        src="./mahihlogo.png"
         alt="Mahi Logo"
         className="w-1/2 pb-1 md:w-1/4"
       />
