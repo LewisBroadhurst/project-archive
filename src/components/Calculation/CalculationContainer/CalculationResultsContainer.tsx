@@ -1,4 +1,4 @@
-import { FlowInputObject } from "../CalculationOverview";
+import { FlowInputObject } from "../QuizOverview";
 import FunFactContainer from "./FunFactContainer";
 
 export default function CalculationContainer({

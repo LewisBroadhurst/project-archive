@@ -4,6 +4,7 @@ import CalculationContainer from "./CalculationContainer/CalculationResultsConta
 import { CSSTransition, SwitchTransition } from "react-transition-group";
 import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
 import NavigationArrow from "../Navigation/NavigationArrow";
+import QuizContainer from "./PreCalculation/QuizContainer";
 
 export type FlowInputObject = {
   flowValueInput: number;
@@ -76,24 +77,9 @@ export default function CalculationOverview() {
             {!showCalculation ? (
               <section className="flex flex-col justify-center gap-8 lg:gap-16">
                 {/* Input Tablet */}
+
+                <QuizContainer />
                 
-                <section className="flex flex-col items-start justify-center gap-2 -mb-4 xl:-mb-10">
-                  <p className="text-2xl lg:text-4xl">
-                    Improving your pricing and execution techniques is great.
-                    Improving profit is better.
-                  </p>
-                  <p className="text-lg opacity-60 lg:text-xl">
-                    Enter your typical monthly flow volume below to
-                    demonstrate the power of FI.
-                  </p>
-                </section>
-
-                <FlowInput
-                  flowValue={flowValue}
-                  handleFlowValueInputChange={handleFlowValueInputChange}
-                  handleSetShowCalculation={handleSetShowCalculation}
-                />
-
                 <MahiProductsContainer />
               </section>
             ) : (

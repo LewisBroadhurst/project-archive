@@ -1,4 +1,4 @@
-import { FlowInputObject } from "../CalculationOverview";
+import { FlowInputObject } from "../QuizOverview";
 
 export default function FlowInputForm({
   flowValue,

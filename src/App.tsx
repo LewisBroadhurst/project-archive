@@ -1,6 +1,6 @@
 import "./App.css";
 import FIIntroduction from "./components/Introduction/FIIntroduction";
-import CalculationOverview from "./components/Calculation/CalculationOverview";
+import CalculationOverview from "./components/Calculation/QuizOverview";
 import CTAOverview from "./components/CallToAction/CTAOverview";
 
 function App() {

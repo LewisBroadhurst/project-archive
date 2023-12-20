@@ -1,4 +1,4 @@
-import { FlowInputObject } from "../CalculationOverview";
+import { FlowInputObject } from "../QuizOverview";
 
 function FunFactValuesContainer({ children }: { children: React.ReactNode }) {
   return (
