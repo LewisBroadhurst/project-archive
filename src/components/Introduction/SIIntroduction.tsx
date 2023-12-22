@@ -1,6 +1,5 @@
 import React from "react";
 import Typed from "typed.js";
-import NavigationArrow from "../Navigation/NavigationArrow";
 
 export default function SIIntroduction() {
   const siStrings = React.useRef(null);

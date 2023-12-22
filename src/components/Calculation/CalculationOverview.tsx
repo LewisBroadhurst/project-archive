@@ -3,7 +3,6 @@ import FlowInput from "./PreCalculation/FlowInputForm";
 import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
 import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
-import NavigationArrow from "../Navigation/NavigationArrow";
 
 export type FlowInputObject = {
   flowValueInput: number;
