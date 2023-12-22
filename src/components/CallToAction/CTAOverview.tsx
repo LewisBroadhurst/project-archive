@@ -3,7 +3,7 @@ import { Widget } from "@typeform/embed-react";
 export default function CTAOverview() {
   return <section
     id="contact-mahi"
-    className="mx-auto flex flex-col justify-center items-start gap-6 pb-24 text-white lg:pb-0 lg:gap-20 lg:h-screen lg:snap-center"
+    className="mx-auto flex flex-col justify-center items-start gap-6 pb-24 text-white lg:gap-20 lg:pb-40"
   >
     <section className="flex flex-col gap-6">
       <h1 className="text-lg md:text-2xl">
@@ -17,7 +17,7 @@ export default function CTAOverview() {
       />
     </section>
 
-    <section className="flex flex-col items-center gap-1 lg:relative lg:-bottom-20">
+    <section className="flex flex-col items-center gap-1">
       <p className="self-center justify-self-end">Made with 🧡</p>
       <img
         src="./mahihlogo.png"

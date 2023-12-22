@@ -57,55 +57,51 @@ export default function CalculationOverview() {
   const goodbyeRef = React.useRef(null);
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
-  return (
-    <section 
-      id="si-calculation"
-      className="flex flex-col items-center justify-center text-white lg:h-screen lg:snap-center"
-    >
-      <SwitchTransition mode="out-in">
-        <CSSTransition
-          key={showCalculation.toString()}
-          nodeRef={nodeRef}
-          addEndListener={(done: any): any => {
-            // @ts-ignore
-            nodeRef.current?.addEventListener("transitionend", done, false);
-          }}
-          classNames="fade"
-        >
-          <div ref={nodeRef}>
-            {!showCalculation ? (
-              <section className="flex flex-col justify-center gap-8 lg:gap-16">
-                {/* Input Tablet */}
-                
-                <section className="flex flex-col items-start justify-center gap-2">
-                  <p className="text-2xl lg:text-4xl">
-                    Now, let's work out what SI can do for you.
-                  </p>
-                  <p className="text-lg opacity-60 lg:text-2xl">
-                    Enter your typical monthly flow volumes below to
-                    demonstrate the power of SI.
-                  </p>
-                </section>
-
-                <FlowInput
-                  flowValue={flowValue}
-                  handleFlowValueInputChange={handleFlowValueInputChange}
-                  handleSetShowCalculation={handleSetShowCalculation}
-                />
-
-                <MahiProductsContainer />
+  return <section 
+    id="si-calculation"
+    className="flex flex-col items-center justify-center text-white"
+  >
+    <SwitchTransition mode="out-in">
+      <CSSTransition
+        key={showCalculation.toString()}
+        nodeRef={nodeRef}
+        addEndListener={(done: any): any => {
+          // @ts-ignore
+          nodeRef.current?.addEventListener("transitionend", done, false);
+        }}
+        classNames="fade"
+      >
+        <div ref={nodeRef}>
+          {!showCalculation ? (
+            <section className="flex flex-col justify-center gap-8 lg:gap-16">
+              {/* Input Tablet */}
+              
+              <section className="flex flex-col items-start justify-center gap-2">
+                <p className="text-2xl lg:text-4xl">
+                  Now, let's work out what SI can do for you.
+                </p>
+                <p className="text-lg opacity-60 lg:text-2xl">
+                  Enter your typical monthly flow volumes below to
+                  demonstrate the power of SI.
+                </p>
               </section>
-            ) : (
-              <CalculationContainer
+
+              <FlowInput
                 flowValue={flowValue}
+                handleFlowValueInputChange={handleFlowValueInputChange}
                 handleSetShowCalculation={handleSetShowCalculation}
               />
-            )}
-          </div>
-        </CSSTransition>
-      </SwitchTransition>
 
-      <NavigationArrow href="#contact-mahi" />
-    </section>
-  );
+              <MahiProductsContainer />
+            </section>
+          ) : (
+            <CalculationContainer
+              flowValue={flowValue}
+              handleSetShowCalculation={handleSetShowCalculation}
+            />
+          )}
+        </div>
+      </CSSTransition>
+    </SwitchTransition>
+  </section>
 }

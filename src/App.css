@@ -62,8 +62,8 @@ input::-webkit-inner-spin-button {
 .navigationArrow {
   opacity: 50%;
   align-self: center;
-  position: relative;
-  bottom: -144px;
+  /* position: relative; */
+  /* bottom: -144px; */
   padding: 8px;
   transition: all ease-in-out 500ms;
 }
