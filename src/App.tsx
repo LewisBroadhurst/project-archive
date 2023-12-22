@@ -6,7 +6,7 @@ import CTAOverview from "./components/CallToAction/CTAOverview";
 function App() {
   return (
     <main className="bg-mahi-orange">
-      <section className="mx-auto flex flex-col gap-40 px-6 sm:px-20 xl:max-w-[1000px]">
+      <section className="mx-auto flex flex-col gap-40 px-6 sm:px-20 xl:max-w-[1200px]">
         <FIIntroduction />
 
         <CalculationOverview />
