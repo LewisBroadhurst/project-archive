@@ -1,9 +1,7 @@
 import React, { useState } from "react";
-import FlowInput from "./PreCalculation/FlowInputForm";
 import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
 import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
-import NavigationArrow from "../Navigation/NavigationArrow";
 import QuizContainer from "./PreCalculation/QuizContainer";
 
 export type FlowInputObject = {
@@ -58,41 +56,37 @@ export default function CalculationOverview() {
   const goodbyeRef = React.useRef(null);
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
-  return (
-    <section 
-      id="fi-calculation"
-      className="flex flex-col items-center justify-center text-white"
-    >
-      <SwitchTransition mode="out-in">
-        <CSSTransition
-          key={showCalculation.toString()}
-          nodeRef={nodeRef}
-          addEndListener={(done: any): any => {
-            // @ts-ignore
-            nodeRef.current?.addEventListener("transitionend", done, false);
-          }}
-          classNames="fade"
-        >
-          <div ref={nodeRef}>
-            {!showCalculation ? (
-              <section className="flex flex-col justify-center gap-8 lg:gap-16">
-                {/* Input Tablet */}
+  return <section 
+    id="fi-calculation"
+    className="flex flex-col items-center justify-center text-white"
+  >
+    <SwitchTransition mode="out-in">
+      <CSSTransition
+        key={showCalculation.toString()}
+        nodeRef={nodeRef}
+        addEndListener={(done: any): any => {
+          // @ts-ignore
+          nodeRef.current?.addEventListener("transitionend", done, false);
+        }}
+        classNames="fade"
+      >
+        <div ref={nodeRef}>
+          {!showCalculation ? (
+            <section className="flex flex-col justify-center gap-8 lg:gap-16">
+              {/* Input Tablet */}
 
-                <QuizContainer />
-                
-                <MahiProductsContainer />
-              </section>
-            ) : (
-              <CalculationContainer
-                flowValue={flowValue}
-                handleSetShowCalculation={handleSetShowCalculation}
-              />
-            )}
-          </div>
-        </CSSTransition>
-      </SwitchTransition>
-
-      <NavigationArrow href="#contact-mahi" />
-    </section>
-  );
+              <QuizContainer />
+              
+              <MahiProductsContainer />
+            </section>
+          ) : (
+            <CalculationContainer
+              flowValue={flowValue}
+              handleSetShowCalculation={handleSetShowCalculation}
+            />
+          )}
+        </div>
+      </CSSTransition>
+    </SwitchTransition>
+  </section>
 }
