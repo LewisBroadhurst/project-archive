@@ -19,9 +19,12 @@ export default function FIIntroduction() {
           Learn More
         </button>
 
-        <button className="py-4 px-6 border rounded-md hover:bg-orange-700">
+        <a 
+          className="py-4 px-6 border rounded-md hover:bg-orange-700"
+          href="#contact-mahi"
+        >
           Contact Us
-        </button>
+        </a>
       </section>
 
 
