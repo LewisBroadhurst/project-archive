@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import CalculationContainer from "./CalculationContainer/CalculationResultsContainer";
 import { CSSTransition, SwitchTransition } from "react-transition-group";
-import MahiProductsContainer from "./PreCalculation/MahiProductsContainer";
 import QuizContainer from "./PreCalculation/QuizContainer";
 
 export type FlowInputObject = {
@@ -76,8 +75,6 @@ export default function CalculationOverview() {
               {/* Input Tablet */}
 
               <QuizContainer />
-              
-              <MahiProductsContainer />
             </section>
           ) : (
             <CalculationContainer
