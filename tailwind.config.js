@@ -4,8 +4,8 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        "mahi-orange": '#FF4514'
-      }
+        "mahi-orange": "#FF4514",
+      },
     },
   },
   plugins: [],

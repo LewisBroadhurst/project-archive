@@ -48,22 +48,20 @@ export default function CalculationContainer({
           <a
             href="#contact-mahi"
             type="button"
-            className="text-md rounded-md border-2 border-slate-300 bg-slate-100 p-2 px-4 font-bold text-mahi-orange duration-300 transition-all hover:border-orange-200 hover:bg-orange-200 sm:p-3 sm:px-6 sm:text-xl"
+            className="text-md rounded-md border-2 border-slate-300 bg-slate-100 p-2 px-4 font-bold text-mahi-orange transition-all duration-300 hover:border-orange-200 hover:bg-orange-200 sm:p-3 sm:px-6 sm:text-xl"
           >
             Learn More
           </a>
 
           <button
             type="button"
-            className="text-white opacity-30 duration-300 transition-all hover:opacity-60"
+            className="text-white opacity-30 transition-all duration-300 hover:opacity-60"
             onClick={handleSetShowCalculation}
           >
             Reset
           </button>
         </section>
-
       </section>
-      
     </section>
   );
 }

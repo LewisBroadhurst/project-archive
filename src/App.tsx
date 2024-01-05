@@ -5,18 +5,19 @@ import CTAOverview from "./components/CallToAction/CTAOverview";
 import Description from "./components/Description/Description";
 
 function App() {
-  return <main className="bg-mahi-orange">
-    <section className="mx-auto flex flex-col gap-40 px-6 sm:px-20 xl:max-w-[1000px] [--duration:500ms]">
+  return (
+    <main className="bg-mahi-orange">
+      <section className="mx-auto flex flex-col gap-40 px-6 [--duration:500ms] sm:px-20 xl:max-w-[1000px]">
+        <FIIntroduction />
 
-      <FIIntroduction />
+        <Description />
 
-      <Description />
+        {/* <CalculationOverview /> */}
 
-      {/* <CalculationOverview /> */}
-
-      <CTAOverview />
-    </section>
-  </main>
+        <CTAOverview />
+      </section>
+    </main>
+  );
 }
 
 export default App;

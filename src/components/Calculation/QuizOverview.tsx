@@ -55,35 +55,37 @@ export default function CalculationOverview() {
   const goodbyeRef = React.useRef(null);
   const nodeRef = showCalculation ? helloRef : goodbyeRef;
 
-  return <section 
-    id="fi-calculation"
-    className="flex flex-col items-center justify-center text-white"
-  >
-    <SwitchTransition mode="out-in">
-      <CSSTransition
-        key={showCalculation.toString()}
-        nodeRef={nodeRef}
-        addEndListener={(done: any): any => {
-          // @ts-ignore
-          nodeRef.current?.addEventListener("transitionend", done, false);
-        }}
-        classNames="fade"
-      >
-        <div ref={nodeRef}>
-          {!showCalculation ? (
-            <section className="flex flex-col justify-center gap-8 lg:gap-16">
-              {/* Input Tablet */}
+  return (
+    <section
+      id="fi-calculation"
+      className="flex flex-col items-center justify-center text-white"
+    >
+      <SwitchTransition mode="out-in">
+        <CSSTransition
+          key={showCalculation.toString()}
+          nodeRef={nodeRef}
+          addEndListener={(done: any): any => {
+            // @ts-ignore
+            nodeRef.current?.addEventListener("transitionend", done, false);
+          }}
+          classNames="fade"
+        >
+          <div ref={nodeRef}>
+            {!showCalculation ? (
+              <section className="flex flex-col justify-center gap-8 lg:gap-16">
+                {/* Input Tablet */}
 
-              <QuizContainer />
-            </section>
-          ) : (
-            <CalculationContainer
-              flowValue={flowValue}
-              handleSetShowCalculation={handleSetShowCalculation}
-            />
-          )}
-        </div>
-      </CSSTransition>
-    </SwitchTransition>
-  </section>
+                <QuizContainer />
+              </section>
+            ) : (
+              <CalculationContainer
+                flowValue={flowValue}
+                handleSetShowCalculation={handleSetShowCalculation}
+              />
+            )}
+          </div>
+        </CSSTransition>
+      </SwitchTransition>
+    </section>
+  );
 }
