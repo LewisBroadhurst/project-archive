@@ -7,6 +7,7 @@ export type FlowInputObject = {
   flowValueInput: number;
   flowPnlGain: number;
   dailyFlowPnlGain: number;
+  selectedCheckbox: string;
 };
 
 export default function CalculationOverview() {
@@ -16,6 +17,7 @@ export default function CalculationOverview() {
     flowValueInput: 0,
     flowPnlGain: 0,
     dailyFlowPnlGain: 0,
+    selectedCheckbox: "",
   });
 
   const handleSetShowCalculation = (event?: any) => {
@@ -27,6 +29,7 @@ export default function CalculationOverview() {
         flowValueInput: 0,
         flowPnlGain: 0,
         dailyFlowPnlGain: 0,
+        selectedCheckbox: "",
       });
   };
 
@@ -40,15 +43,18 @@ export default function CalculationOverview() {
     const dailyFlowPnlGain = flowPnlGain / 30;
 
     setFlowValue({
+      ...flowValue,
       flowValueInput: Math.round(flowValueInput),
       flowPnlGain: Math.round(flowPnlGain),
       dailyFlowPnlGain: Math.round(dailyFlowPnlGain),
     });
 
-    // from 1-5 input, 1-5 Lamborgini Urus
-    // from 5-20 input, might be time to check out some exotic private islands
-    // from 20-50 input, might be time to buy a jet to fly to your private island
+    console.log(flowValue)
   };
+
+  const handleRadioInputChange = (event: any) => {
+
+  }
 
   // Animation Related
   const helloRef = React.useRef(null);
@@ -72,11 +78,12 @@ export default function CalculationOverview() {
         >
           <div ref={nodeRef}>
             {!showCalculation ? (
-              <section className="flex flex-col justify-center gap-8 lg:gap-16">
-                {/* Input Tablet */}
-
-                <QuizContainer />
-              </section>
+              <QuizContainer 
+                flowValue={flowValue}
+                handleFlowValueInputChange={handleFlowValueInputChange}
+                handleRadioInputChange={handleRadioInputChange}
+                handleSetShowCalculation={handleSetShowCalculation}
+              />
             ) : (
               <CalculationContainer
                 flowValue={flowValue}

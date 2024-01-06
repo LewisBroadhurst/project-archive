@@ -1,15 +1,26 @@
 import { useState } from "react";
+import { FlowInputObject } from "../QuizOverview";
 
-export default function QuizContainer() {
+export default function QuizContainer({
+  flowValue,
+  handleFlowValueInputChange,
+  handleRadioInputChange,
+  handleSetShowCalculation,
+}: {
+  flowValue: FlowInputObject;
+  handleFlowValueInputChange: (event: any) => void;
+  handleRadioInputChange: (event: any) => void;
+  handleSetShowCalculation: () => void;
+}) {
 
-  const [flowValueInput, setFlowValueInput] = useState<number>(0);
+  const { flowValueInput, } = flowValue
 
   return (
     <section className="flex flex-col gap-6">
 
       <section className="flex flex-col gap-1">
         <h2 className="text-5xl">Calculating the value add of FI.</h2>
-        <h3 className="text-2xl opacity-70">How will the bottom line be improved?</h3>
+        <h3 className="text-2xl opacity-70">How will your bottom line be improved?</h3>
       </section>
 
       <form className="flex flex-col items-start gap-6 text-xl">
@@ -26,7 +37,7 @@ export default function QuizContainer() {
               className="max-w-[50px] p-2 focus:outline-none md:max-w-[200px] md:p-4"
               value={flowValueInput ? flowValueInput : ""}
               placeholder="100"
-              // onChange={handleFlowValueInputChange}
+              onChange={handleFlowValueInputChange}
             />
 
             <span className="whitespace-nowrap p-4 text-xs font-bold hover:cursor-default sm:text-xl">
@@ -62,7 +73,10 @@ export default function QuizContainer() {
 
         </section>
         
-        <button className="rounded-md border bg-white px-4 py-2 text-slate-500 font-bold hover:bg-slate-200 sm:px-8 sm:py-4">
+        <button 
+          className="rounded-md bg-white px-4 py-2 text-slate-500 font-bold border-4 hover:bg-slate-200 sm:px-8 sm:py-4"
+          onClick={handleSetShowCalculation}
+        >
           Calculate 📈
         </button>
       </form>
