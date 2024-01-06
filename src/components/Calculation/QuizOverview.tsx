@@ -58,7 +58,7 @@ export default function CalculationOverview() {
   return (
     <section
       id="fi-calculation"
-      className="flex flex-col items-center justify-center text-white"
+      className="flex flex-col items-start justify-center text-white"
     >
       <SwitchTransition mode="out-in">
         <CSSTransition

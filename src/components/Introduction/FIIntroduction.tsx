@@ -12,8 +12,7 @@ export default function FIIntroduction() {
         />
 
         <h1 className="text-2xl sm:text-5xl">
-          Improved pricing and execution. Greater spread capture. Increased P&L
-          generation.
+          Improved pricing and execution. Greater spread capture. Increased P&L generation.
         </h1>
       </section>
 
