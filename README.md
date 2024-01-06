@@ -6,6 +6,7 @@ python -m venv venv
 
 # For requirements.txt...
 pip install jupyter
+pip install numpy
 
 # Run notebook
 jupyter notebook
