@@ -53,7 +53,14 @@ export default function CalculationOverview() {
   };
 
   const handleRadioInputChange = (event: any) => {
+    const selectedCheckbox = event.target.value
 
+    setFlowValue({
+      ...flowValue,
+      selectedCheckbox,
+    })
+
+    console.log(flowValue)
   }
 
   // Animation Related
