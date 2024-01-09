@@ -105,7 +105,7 @@ export default function FunFactContainer({
 
   return (
     <section className="flex w-full flex-row rounded-md border lg:w-[400px] lg:flex-col">
-      <section className="hidden flex-1 flex-col gap-4 border-r p-4 sm:gap-6 sm:p-6 md:flex lg:border-b">
+      <section className="hidden flex-1 flex-col gap-4 border-r p-4 sm:gap-6 sm:p-6 md:flex lg:border-b lg:border-r-0">
         <section className="flex flex-row justify-between border-b pb-1 text-sm opacity-75 sm:text-base">
           <h2>Monthly Value Add</h2>
           <h2>${flowPnlGain.toLocaleString()}</h2>

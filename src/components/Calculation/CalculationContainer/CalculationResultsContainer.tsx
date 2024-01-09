@@ -8,17 +8,21 @@ export default function CalculationContainer({
   flowValue: FlowInputObject;
   handleSetShowCalculation: () => void;
 }) {
-  const { flowValueInput, flowPnlGain, dailyFlowPnlGain } = flowValue;
+  const { flowValueInput, flowPnlGain, dailyFlowPnlGain, selectedCheckbox } = flowValue;
+
+  const title = () => {
+    if (selectedCheckbox !== "20") return "Close... The answer is $20+/M";
+
+    return "Correct! We can improve flow yield by $20+/M";
+  }
 
   return (
-    <section className="flex flex-col items-center justify-center gap-10 lg:flex-row-reverse lg:gap-20">
+    <section className="flex flex-col items-start lg:items-center justify-center gap-10 lg:flex-row-reverse lg:gap-20">
       <FunFactContainer flowValue={flowValue} />
 
       {/* USD gains */}
-      <section className="flex flex-col items-start justify-start gap-4 sm:w-[500px] sm:gap-8">
-        <h1 className="border-b-2 pb-1 text-xl sm:text-center sm:text-3xl">
-          Breaking down the numbers...
-        </h1>
+      <section className="flex flex-col items-start justify-start gap-4 lg:w-[500px] sm:gap-8">
+        <h1 className="underline underline-offset-4 text-xl sm:text-3xl">{title()} </h1>
 
         <section>
           <p className="text-md sm:text-2xl">
@@ -29,10 +33,25 @@ export default function CalculationContainer({
               $20+/M uplift on typical flow, extracting an extra $
               {flowPnlGain.toLocaleString()} profit every month*.{" "}
             </span>
+            <span></span>
           </p>
           <span className="text-sm opacity-40">
             Based on your current ${flowValueInput.toLocaleString()}{" "}
             Billion/Month flow volume.
+          </span>
+        </section>
+
+        <section>
+          <p className="text-md sm:text-2xl">
+            <span>
+              We have several clients successfully using FI in production,{" "}
+            </span>
+            <span className="opacity-60">
+              consistently achieving a $20+/M uplift on their flow.
+            </span>
+          </p>
+          <span className="text-sm opacity-40">
+            Are you next?
           </span>
         </section>
 

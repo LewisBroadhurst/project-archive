@@ -17,12 +17,12 @@ export default function QuizContainer({
   return (
     <section className="flex flex-col gap-6">
 
-      <section className="flex flex-col gap-1">
-        <h2 className="text-5xl">Calculating the value add of FI.</h2>
-        <h3 className="text-2xl opacity-70">How will your bottom line be improved?</h3>
+      <section className="flex flex-col md:gap-1">
+        <h2 className="text-4xl md:text-5xl">Calculating the value add of FI.</h2>
+        <h3 className="text-lg md:text-2xl opacity-70">How will your bottom line be improved?</h3>
       </section>
 
-      <form className="flex flex-col items-start gap-6 text-xl" onSubmit={handleSetShowCalculation}>
+      <form className="flex flex-col items-start gap-6" onSubmit={handleSetShowCalculation}>
 
         <div className="flex flex-col gap-0.5">
           <label htmlFor="" className="opacity-60 text-sm">Monthly flow in $Billions</label>
@@ -47,7 +47,7 @@ export default function QuizContainer({
 
         <section className="flex flex-col gap-2">
 
-          <h3 className="opacity-60">What $/M impact do you believe FI could have on your flow?</h3>
+          <h3 className="opacity-60 text-sm sm:text-xl">What $/M impact do you believe FI could have on your flow?</h3>
 
           <div className="flex flex-row items-baseline gap-2">
             <QuizCheckbox
