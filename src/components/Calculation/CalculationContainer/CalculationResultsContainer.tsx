@@ -43,7 +43,7 @@ export default function CalculationContainer({
       <section>
         <p className="text-md sm:text-2xl">
           <span>
-            We currently have several clients successfully using FI in production,{" "}
+            We currently have several clients successfully using Flow Imbalance in production,{" "}
           </span>
           <span className="opacity-60">
             consistently achieving significant flow uplift with{" "}
