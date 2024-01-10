@@ -18,9 +18,12 @@ export default function FIIntroduction() {
 
       <section className="flex flex-col items-center gap-4">
         <section className="flex flex-row gap-4 text-lg">
-          <button className="rounded-md border bg-white px-4 py-2 text-mahi-orange hover:bg-slate-200 sm:px-8 sm:py-4">
+          <a 
+            className="rounded-md border bg-white px-4 py-2 text-mahi-orange hover:bg-slate-200 sm:px-8 sm:py-4"
+            href="#fi-calculation"
+          >
             Learn More
-          </button>
+          </a>
 
           <a
             className="rounded-md border px-4 py-2 hover:bg-orange-700 sm:px-8 sm:py-4"

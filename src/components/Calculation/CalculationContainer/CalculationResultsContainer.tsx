@@ -68,7 +68,7 @@ export default function CalculationContainer({
           type="button"
           className="text-md rounded-md border-2 border-slate-300 bg-slate-100 p-2 px-4 font-bold text-mahi-orange transition-all duration-300 hover:border-orange-200 hover:bg-orange-200 sm:p-3 sm:px-6 sm:text-xl"
         >
-          Learn More
+          Contact Us
         </a>
 
         <button
