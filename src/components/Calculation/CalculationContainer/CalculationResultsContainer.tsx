@@ -43,10 +43,13 @@ export default function CalculationContainer({
       <section>
         <p className="text-md sm:text-2xl">
           <span>
-            We have several clients successfully using FI in production,{" "}
+            We currently have several clients successfully using FI in production,{" "}
           </span>
           <span className="opacity-60">
-            consistently achieving a $20+/M uplift on their flow.
+            consistently achieving significant flow uplift with{" "}
+          </span>
+          <span>
+            no client impact.
           </span>
         </p>
         <span className="text-sm opacity-40">
