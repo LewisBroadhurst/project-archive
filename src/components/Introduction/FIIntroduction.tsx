@@ -2,18 +2,23 @@ export default function FIIntroduction() {
   return (
     <header
       id="fi-introduction"
-      className="flex flex-col items-start gap-6 pt-24 text-white sm:gap-12 xl:mx-auto xl:items-center xl:pt-40 xl:text-center"
+      className="flex flex-col items-start gap-6 pt-24 text-white sm:gap-12 xl:mx-auto xl:pt-40"
     >
       <section className="flex flex-col gap-4">
         <img
           src="./mahihlogo.png"
           alt="Mahi Logo"
-          className="w-40 xl:w-32 xl:self-center"
+          className="w-40 xl:w-32"
         />
 
-        <h1 className="text-2xl sm:text-5xl">
-          Improved pricing and execution. Greater spread capture. Increased P&L generation.
-        </h1>
+        <section className="flex flex-col gap-1">
+          <h1 className="text-3xl sm:text-5xl">
+            Flow Imbalance.
+          </h1>
+          <h1 className="text-3xl sm:text-5xl">
+            Improved pricing and execution. Greater spread capture. Increased P&L generation.
+          </h1>
+        </section>
       </section>
 
       <section className="flex flex-col items-center gap-4">
