@@ -1,0 +1,41 @@
+.adoptTitle{
+    text-align: center;
+    background-color: #003E1F;
+    color: white;
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+.adoptPageContainer{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.filtersContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    font-size: 20px;
+    background-color: #ededed;
+}
+
+@media (min-width: 1100px){
+    .filterForm>ul{
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+.filtersForm{
+    display: none;
+    flex-direction: column;
+}
+
+.filtersContainer>button{
+    border: #E07A5F;;
+}

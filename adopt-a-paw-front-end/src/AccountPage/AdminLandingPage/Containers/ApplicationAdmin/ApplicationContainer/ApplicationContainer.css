@@ -1,0 +1,62 @@
+.AC__form--formContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.AC__form--updateApp {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.AC__form--updateApp>button,
+.AC__form--updateApp>select,
+.AC__form--formContainer>button {
+    margin: 0.5rem 0.5rem;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.AC__form--updateApp>button {
+    background-color: #48bf53;
+    transition: all 0.5s ease-in-out 0s;
+}
+
+.AC__form--updateApp>button:hover {
+    background-color: #11823b;
+    cursor: pointer;
+    color: white;
+    transform: scale(0.95);
+}
+
+.AC__form--updateApp>select {
+    background-color: white;
+}
+
+.AC__form--formContainer>button {
+    background-color: #F1202B;
+    transition: all 0.5s ease-in-out 0s;
+}
+
+.AC__form--formContainer>button:hover {
+    background-color: #BD1628;
+    color: white;
+    cursor: pointer;
+    transform: scale(0.95);
+}
+
+.AL__actioned {
+    padding: 1rem;
+}
+
+.AL__actioned>p {
+    text-align: left;
+    font-size: 2rem;
+}
+
+.AL__actioned>img {
+    border-radius: 0.25rem;
+}
